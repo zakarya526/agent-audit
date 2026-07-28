@@ -38,12 +38,22 @@ for (const s of sel) {
     const body = await res.text();
     const local = `${s.repo.replace("/", "__")}__${p.replaceAll("/", "__")}`;
     fs.writeFileSync(path.join("test/corpus/files", local), body);
-    localFiles.push({ sourcePath: p, local, lines: body.split("\n").length, bytes: Buffer.byteLength(body) });
+    localFiles.push({
+      sourcePath: p,
+      local,
+      lines: body.split("\n").length,
+      bytes: Buffer.byteLength(body),
+    });
   }
   // 3. License text (GitHub license API at HEAD).
-  const lic = await fetch(`https://api.github.com/repos/${s.repo}/license`, { headers: H }).then((r) => (r.ok ? r.json() : null));
+  const lic = await fetch(`https://api.github.com/repos/${s.repo}/license`, { headers: H }).then(
+    (r) => (r.ok ? r.json() : null),
+  );
   if (lic?.content) {
-    fs.writeFileSync(path.join("test/corpus/licenses", `${s.repo.replace("/", "__")}.txt`), Buffer.from(lic.content, "base64"));
+    fs.writeFileSync(
+      path.join("test/corpus/licenses", `${s.repo.replace("/", "__")}.txt`),
+      Buffer.from(lic.content, "base64"),
+    );
   }
   manifest.push({
     repo: s.repo,
@@ -55,7 +65,16 @@ for (const s of sel) {
     language: s.language,
     files: localFiles,
   });
-  console.log(`${s.repo} @ ${s.commit.slice(0, 8)} ${localFiles.map((f) => `${f.sourcePath}(${f.lines}L)`).join(" ")}`);
+  console.log(
+    `${s.repo} @ ${s.commit.slice(0, 8)} ${localFiles.map((f) => `${f.sourcePath}(${f.lines}L)`).join(" ")}`,
+  );
 }
-fs.writeFileSync("test/corpus/manifest.json", JSON.stringify({ fetchedAt: "2026-07-28", selectionRule: "scripts/corpus-build/select.mjs", repos: manifest }, null, 2));
+fs.writeFileSync(
+  "test/corpus/manifest.json",
+  JSON.stringify(
+    { fetchedAt: "2026-07-28", selectionRule: "scripts/corpus-build/select.mjs", repos: manifest },
+    null,
+    2,
+  ),
+);
 console.log("manifest written");

@@ -30,10 +30,30 @@ for (const line of fs.readFileSync(`${dir}/repo-meta.tsv`, "utf8").trim().split(
 }
 
 const formats = [
-  { key: "claude-md", file: "search-CLAUDE.md.tsv", quota: 8, keep: (p) => p.toLowerCase() === "claude.md" },
-  { key: "agents-md", file: "search-AGENTS.md.tsv", quota: 6, keep: (p) => p.toLowerCase() === "agents.md" },
-  { key: "cursor-rules", file: "search-cursor-rules.tsv", quota: 3, keep: (p) => /^\.cursor\/rules\/[^/]+\.mdc$/.test(p) },
-  { key: "copilot-instructions", file: "search-copilot-instructions.md.tsv", quota: 3, keep: (p) => p === ".github/copilot-instructions.md" || p === "copilot-instructions.md" },
+  {
+    key: "claude-md",
+    file: "search-CLAUDE.md.tsv",
+    quota: 8,
+    keep: (p) => p.toLowerCase() === "claude.md",
+  },
+  {
+    key: "agents-md",
+    file: "search-AGENTS.md.tsv",
+    quota: 6,
+    keep: (p) => p.toLowerCase() === "agents.md",
+  },
+  {
+    key: "cursor-rules",
+    file: "search-cursor-rules.tsv",
+    quota: 3,
+    keep: (p) => /^\.cursor\/rules\/[^/]+\.mdc$/.test(p),
+  },
+  {
+    key: "copilot-instructions",
+    file: "search-copilot-instructions.md.tsv",
+    quota: 3,
+    keep: (p) => p === ".github/copilot-instructions.md" || p === "copilot-instructions.md",
+  },
 ];
 
 const REDIST_OK = (l) => l !== "NONE" && l !== "NOASSERTION";
@@ -57,7 +77,8 @@ const selected = new Map(); // repo -> {format, paths}
 const cmp = (a, b) => meta.get(b).stars - meta.get(a).stars || a.localeCompare(b);
 for (const f of formats) {
   const candidates = [...byFormat.get(f.key).keys()].filter((r) => !selected.has(r)).sort(cmp);
-  for (const r of candidates.slice(0, f.quota)) selected.set(r, { format: f.key, paths: byFormat.get(f.key).get(r) });
+  for (const r of candidates.slice(0, f.quota))
+    selected.set(r, { format: f.key, paths: byFormat.get(f.key).get(r) });
 }
 
 // Non-Node supplement (rule 4)
@@ -100,16 +121,27 @@ if (nodeCount() < 12) {
     selected.delete(drop);
     const add = pool.shift();
     selected.set(add.r, { format: add.format, paths: add.paths });
-    console.log(`supplement-4b: dropped ${drop} (${meta.get(drop).lang}), added ${add.r} (${meta.get(add.r).lang})`);
+    console.log(
+      `supplement-4b: dropped ${drop} (${meta.get(drop).lang}), added ${add.r} (${meta.get(add.r).lang})`,
+    );
   }
 }
 
 const rows = [...selected.entries()].map(([r, v]) => ({
-  repo: r, format: v.format, paths: v.paths,
-  stars: meta.get(r).stars, license: meta.get(r).license,
-  language: meta.get(r).lang, branch: meta.get(r).branch,
+  repo: r,
+  format: v.format,
+  paths: v.paths,
+  stars: meta.get(r).stars,
+  license: meta.get(r).license,
+  language: meta.get(r).lang,
+  branch: meta.get(r).branch,
 }));
 rows.sort((a, b) => b.stars - a.stars || a.repo.localeCompare(b.repo));
 fs.writeFileSync(`${dir}/selection.json`, JSON.stringify(rows, null, 2));
-console.log(`${rows.length} repos selected; non-Node: ${rows.filter((x) => !isNode(x.language)).length}`);
-for (const x of rows) console.log(`${x.stars}\t${x.language}\t${x.license}\t${x.format}\t${x.repo}\t${x.paths.join(",")}`);
+console.log(
+  `${rows.length} repos selected; non-Node: ${rows.filter((x) => !isNode(x.language)).length}`,
+);
+for (const x of rows)
+  console.log(
+    `${x.stars}\t${x.language}\t${x.license}\t${x.format}\t${x.repo}\t${x.paths.join(",")}`,
+  );

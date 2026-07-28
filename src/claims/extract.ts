@@ -62,7 +62,11 @@ interface Ctx {
   repoName: string;
 }
 
-export function extractFromMarkdown(file: string, source: string, opts: ExtractOptions = {}): Candidate[] {
+export function extractFromMarkdown(
+  file: string,
+  source: string,
+  opts: ExtractOptions = {},
+): Candidate[] {
   const tree = processor.parse(source);
   const ctx: Ctx = {
     file,
@@ -219,7 +223,14 @@ function handleFence(node: Code, ctx: Ctx): void {
  * directory; only extension-bearing leaves are files (DEV tuning).
  */
 function handleTreeBlock(ctx: Ctx, lines: string[], startLine: number): void {
-  interface Entry { col: number; path: string; line: number; raw: string; slash: boolean; children: boolean; }
+  interface Entry {
+    col: number;
+    path: string;
+    line: number;
+    raw: string;
+    slash: boolean;
+    children: boolean;
+  }
   const entries: Entry[] = [];
   const stack: { col: number; path: string }[] = [{ col: -1, path: "" }];
   let sawRootLabel = false;
@@ -253,7 +264,14 @@ function handleTreeBlock(ctx: Ctx, lines: string[], startLine: number): void {
       const base = name === "root" || name === ctx.repoName ? "" : name;
       stack.length = 1;
       if (base) {
-        entries.push({ col: -2, path: base, line: startLine + i, raw, slash: true, children: true });
+        entries.push({
+          col: -2,
+          path: base,
+          line: startLine + i,
+          raw,
+          slash: true,
+          children: true,
+        });
         stack.push({ col: -1, path: base });
       }
       return;
@@ -263,7 +281,15 @@ function handleTreeBlock(ctx: Ctx, lines: string[], startLine: number): void {
   for (const e of entries) {
     const last = e.path.split("/").pop() ?? "";
     const isDir = e.children || e.slash || !BASENAME_EXT_RE.test(last);
-    push(ctx, isDir ? "directory" : "file-path", e.path, e.line, e.raw, "fenced-untagged", "medium");
+    push(
+      ctx,
+      isDir ? "directory" : "file-path",
+      e.path,
+      e.line,
+      e.raw,
+      "fenced-untagged",
+      "medium",
+    );
   }
 }
 
@@ -320,7 +346,11 @@ function handleCommandLine(ctx: Ctx, raw: string, line: number, tagged: boolean)
     }
   }
 
-  const form: MarkdownForm = dollar ? "fenced-dollar" : tagged ? "fenced-tagged" : "fenced-untagged";
+  const form: MarkdownForm = dollar
+    ? "fenced-dollar"
+    : tagged
+      ? "fenced-tagged"
+      : "fenced-untagged";
   const first = commands[0];
 
   if (first && !first.head && first.assignments.length > 0 && commands.length === 1) {
@@ -332,12 +362,18 @@ function handleCommandLine(ctx: Ctx, raw: string, line: number, tagged: boolean)
     return;
   }
 
-  const headsOk = commands.length > 0 && commands.every((c) => !c.head || VALID_HEAD_RE.test(c.head));
+  const headsOk =
+    commands.length > 0 && commands.every((c) => !c.head || VALID_HEAD_RE.test(c.head));
   const nonGeneric = commands.filter((c) => c.head && !GENERIC_HEADS.has(baseName(c.head)));
   const genericWithRepoArg = commands.some(
-    (c) => c.head && GENERIC_HEADS.has(baseName(c.head)) && c.args.some((a) => !a.startsWith("-") && !isUrlish(a) && (pathShaped(a) || a.endsWith("/"))),
+    (c) =>
+      c.head &&
+      GENERIC_HEADS.has(baseName(c.head)) &&
+      c.args.some((a) => !a.startsWith("-") && !isUrlish(a) && (pathShaped(a) || a.endsWith("/"))),
   );
-  const venvOnly = commands.every((c) => /^python3?$/.test(baseName(c.head)) && c.args[0] === "-m" && c.args[1] === "venv");
+  const venvOnly = commands.every(
+    (c) => /^python3?$/.test(baseName(c.head)) && c.args[0] === "-m" && c.args[1] === "venv",
+  );
   const consumerInstall = CONSUMER_CTX_RE.test(ctx.lastProse);
 
   let confidence: Confidence;
@@ -378,7 +414,10 @@ function handleCommandLine(ctx: Ctx, raw: string, line: number, tagged: boolean)
     }
     for (const arg of c.args) {
       if (arg.startsWith("-")) continue;
-      if (!isUrlish(arg) && (pathShaped(arg) || (arg.endsWith("/") && arg.length > 1 && /^\S+$/.test(arg)))) {
+      if (
+        !isUrlish(arg) &&
+        (pathShaped(arg) || (arg.endsWith("/") && arg.length > 1 && /^\S+$/.test(arg)))
+      ) {
         pushPath(ctx, arg, line, raw, "path-token", "", confidence === "low" ? "low" : undefined);
       }
     }
@@ -394,8 +433,10 @@ function baseName(head: string): string {
 // Inline code
 // ---------------------------------------------------------------------------
 
-const IMPERATIVE_CTX_RE = /(?:\b(?:run|runs|running|execute|executes|use|uses|using|via|with|invoke|then|command)\b[^.!?]{0,40}|:)\s*$/i;
-const ENV_CTX_RE = /\b(?:set|export|env(?:ironment)?|variable|required|require|define|configure|secret)\b/i;
+const IMPERATIVE_CTX_RE =
+  /(?:\b(?:run|runs|running|execute|executes|use|uses|using|via|with|invoke|then|command)\b[^.!?]{0,40}|:)\s*$/i;
+const ENV_CTX_RE =
+  /\b(?:set|export|env(?:ironment)?|variable|required|require|define|configure|secret)\b/i;
 const DIR_CTX_RE = /\b(?:director(?:y|ies)|folder|under|inside|within)\b/i;
 
 function handleInlineCode(node: InlineCode, ctx: Ctx, before: string, after: string): void {
@@ -419,7 +460,15 @@ function handleInlineCode(node: InlineCode, ctx: Ctx, before: string, after: str
   }
 
   if (/^[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+$/.test(value) && !ENV_DENYLIST.has(value)) {
-    push(ctx, "env-var", value, line, value, "inline-code", ENV_CTX_RE.test(context) ? "high" : "medium");
+    push(
+      ctx,
+      "env-var",
+      value,
+      line,
+      value,
+      "inline-code",
+      ENV_CTX_RE.test(context) ? "high" : "medium",
+    );
     return;
   }
   // Single-word SCREAMING token, only inside env-flavoured sections (DEV tuning).
@@ -450,10 +499,15 @@ function handleInlineCode(node: InlineCode, ctx: Ctx, before: string, after: str
       commands = [];
     }
     const first = commands[0];
-    if (!first || !first.head || !VALID_HEAD_RE.test(first.head)) return;
+    if (!first?.head || !VALID_HEAD_RE.test(first.head)) return;
     const nonGeneric = commands.filter((c) => c.head && !GENERIC_HEADS.has(baseName(c.head)));
     const genericWithRepoArg = commands.some(
-      (c) => c.head && GENERIC_HEADS.has(baseName(c.head)) && c.args.some((a) => !a.startsWith("-") && !isUrlish(a) && (pathShaped(a) || a.endsWith("/"))),
+      (c) =>
+        c.head &&
+        GENERIC_HEADS.has(baseName(c.head)) &&
+        c.args.some(
+          (a) => !a.startsWith("-") && !isUrlish(a) && (pathShaped(a) || a.endsWith("/")),
+        ),
     );
     const consumerInstall = CONSUMER_CTX_RE.test(before);
     // DEV tuning: `cargo build/test` alternation shorthand and ALL-CAPS
@@ -476,7 +530,15 @@ function handleInlineCode(node: InlineCode, ctx: Ctx, before: string, after: str
     for (const c of commands) {
       for (const arg of c.args) {
         if (!arg.startsWith("-") && pathShaped(arg)) {
-          pushPath(ctx, arg, line, value, "inline-code", "", confidence === "low" ? "low" : undefined);
+          pushPath(
+            ctx,
+            arg,
+            line,
+            value,
+            "inline-code",
+            "",
+            confidence === "low" ? "low" : undefined,
+          );
         }
       }
     }
@@ -544,7 +606,12 @@ function pathShaped(token: string): boolean {
   if (KNOWN_FILENAMES.has(token)) return true;
   if (!token.includes("/")) {
     // Bare basename with a code/config extension (DEV tuning: lerna.json, config.py).
-    return /^[\w.-]+$/.test(token) && BASENAME_EXT_RE.test(token) && token.includes(".") && !token.startsWith("-");
+    return (
+      /^[\w.-]+$/.test(token) &&
+      BASENAME_EXT_RE.test(token) &&
+      token.includes(".") &&
+      !token.startsWith("-")
+    );
   }
   return /^\.?\.?\/?[\w.@-]+(?:\/[\w.@-]+)+\/?$/.test(token);
 }
@@ -611,5 +678,13 @@ function pushRuntime(
   const op = m[2] ?? (m[4] ? ">=" : "=");
   const version = m[3] ?? "";
   if (!version) return;
-  push(ctx, "runtime-version", `${name}${op === "=" ? "@" : op}${version}`, line, sourceText, form, "high");
+  push(
+    ctx,
+    "runtime-version",
+    `${name}${op === "=" ? "@" : op}${version}`,
+    line,
+    sourceText,
+    form,
+    "high",
+  );
 }

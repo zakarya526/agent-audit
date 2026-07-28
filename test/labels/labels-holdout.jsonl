@@ -1,0 +1,142 @@
+{"id":"c89842e791e2","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"bf8b0e792962","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"c01c75e9f70b","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"2d857b598869","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"bdcdad3a600f","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"1db2b17c8536","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"bc0516d5c792","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"480bc363fc5b","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"bd76f2a56339","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"ab0655221d83","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"c903416bd611","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"2e98520df36c","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"b0b6adf86f6b","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"6ae1db2013d3","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"e72d397297ce","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"43f1135a8a5f","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"60a4e20c44e1","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"84713167cc14","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"bb19dfa8d622","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"7f09d40a7d23","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"bdad4bb8252e","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"4aa5cba28311","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"aadfac5ceb3c","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"c3e9c60ccad2","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"7d862e917ea7","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"ea7d79423213","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"d5566ff38482","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"a4821874d306","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"d423dc310190","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"637034f3f461","label":"not-claim","note":"Chinese prose in 4-space-indented file parsed as code block"}
+{"id":"9cdc6896460f","label":"not-claim","note":"slash word pair release/version"}
+{"id":"5d84a81bcb0a","label":"not-claim","note":"tsup build output dist/ (C2)"}
+{"id":"c6f16c7f7e97","label":"claim"}
+{"id":"b28acc12254e","label":"claim"}
+{"id":"d859eff5dab7","label":"claim"}
+{"id":"6eda6177935a","label":"claim"}
+{"id":"f35319dc9957","label":"claim"}
+{"id":"25df4b66a336","label":"claim"}
+{"id":"7c8d459814df","label":"claim"}
+{"id":"6bb50b737228","label":"claim"}
+{"id":"6cb085aff6f0","label":"claim"}
+{"id":"5dfb55092f3f","label":"claim"}
+{"id":"14d0cf692438","label":"claim"}
+{"id":"479588344dbe","label":"claim"}
+{"id":"22cf0d7f77d5","label":"claim"}
+{"id":"6ede6a1bfcfe","label":"claim"}
+{"id":"74bd74ce7d3d","label":"claim"}
+{"id":"8e36acb37671","label":"claim"}
+{"id":"99c08294bf2d","label":"not-claim","note":"bare extension token .tsx"}
+{"id":"349fe6148d5b","label":"claim"}
+{"id":"865a75012058","label":"not-claim","note":"relative import specifier, not root-resolvable"}
+{"id":"aee0424740b7","label":"claim"}
+{"id":"1df115c28903","label":"claim"}
+{"id":"d5edaebf3b0b","label":"claim"}
+{"id":"860ad2101e95","label":"claim"}
+{"id":"59bc955545c0","label":"not-claim","note":"basename of already-based llms.txt","rubricGap":true}
+{"id":"d7ba4647355f","label":"not-claim","note":"slash word chain"}
+{"id":"dd4213c14e90","label":"not-claim","note":"based under apps/docs/src/pages/docs/","rubricGap":true}
+{"id":"5ef3e9a21541","label":"not-claim","note":"slash word pair"}
+{"id":"cae5c97b9490","label":"claim","note":"do-not-edit presupposes existence (E7)"}
+{"id":"9a6838a440fc","label":"claim"}
+{"id":"f8863dbd59c3","label":"claim"}
+{"id":"1a9ad61c8924","label":"claim"}
+{"id":"7ef3144639a6","label":"claim"}
+{"id":"39b2ce641bd4","label":"claim"}
+{"id":"95c8738534d4","label":"not-claim","note":"bump type list, not a path"}
+{"id":"91a7a03ad66f","label":"claim"}
+{"id":"7db53ae3528a","label":"not-claim","note":"slash word pair"}
+{"id":"8d82e3068674","label":"not-claim","note":"slash word pair"}
+{"id":"25342d8907ee","label":"claim","note":"presented as runnable; flag spelling drift is checker business"}
+{"id":"cc3fe9912803","label":"claim"}
+{"id":"9fb0b7c31a5b","label":"not-claim","note":"slash word pair"}
+{"id":"2f211171c48a","label":"claim"}
+{"id":"2bd42d106c4b","label":"claim"}
+{"id":"efc2cae840b0","label":"claim"}
+{"id":"63086a2734ad","label":"claim"}
+{"id":"a6c50b65b7f4","label":"not-claim","note":"column names src/dst"}
+{"id":"1d3016086330","label":"not-claim","note":"based lib/ subdirectory","rubricGap":true}
+{"id":"42fb2f3a4076","label":"claim"}
+{"id":"45d73a2b4e88","label":"claim"}
+{"id":"1284c3ae63ad","label":"claim"}
+{"id":"a5246119337a","label":"claim"}
+{"id":"3dc0eb13a079","label":"not-claim","note":"tool name list"}
+{"id":"16a145006386","label":"claim"}
+{"id":"d3e3247e5f5e","label":"not-claim","note":"slash word pair front/backend"}
+{"id":"1c057e6cde7b","label":"claim"}
+{"id":"8bdade69462b","label":"not-claim","note":"prose-command overcapture: value includes trailing prose; real claim is `pnpm build:core` (missed row)"}
+{"id":"67ac6d28fe7e","label":"claim"}
+{"id":"16d1405ec3a8","label":"not-claim","note":"slash word pair Bun/TypeScript"}
+{"id":"7e892bf0a049","label":"claim"}
+{"id":"aa934aaeced7","label":"not-claim","note":"compiled binary output path (C2)"}
+{"id":"30b48f7a96c2","label":"claim"}
+{"id":"0a83c1322d5e","label":"claim"}
+{"id":"6cafea85e10a","label":"claim","note":"placeholder arg, concrete target (yarn release:version precedent)"}
+{"id":"1ba78e35970c","label":"claim"}
+{"id":"a65cfc08e044","label":"claim"}
+{"id":"1a4efa7aa8b7","label":"claim"}
+{"id":"6c81ea127956","label":"claim"}
+{"id":"f09829e69a9e","label":"claim"}
+{"id":"0881db2e0964","label":"not-claim","note":"build output dist/ (C2)"}
+{"id":"4139719f4f1f","label":"claim"}
+{"id":"845f0ac7ba94","label":"claim"}
+{"id":"f839a7d2b36b","label":"claim"}
+{"id":"c195fa6ce09a","label":"claim"}
+{"id":"9fd9321786bf","label":"claim"}
+{"id":"722631d7031a","label":"claim"}
+{"id":"b4c486b23fc0","label":"not-claim","note":"bare extension token"}
+{"id":"f0c2a757c184","label":"not-claim","note":"bare extension token"}
+{"id":"1a8b8bca76a3","label":"not-claim","note":"import statement example, not a command"}
+{"id":"d15895ae81e1","label":"not-claim","note":"slash word pair"}
+{"id":"8811487a9af8","label":"not-claim","note":"TS syntax fragment"}
+{"id":"41c37ee81cff","label":"not-claim","note":"naming convention token, not an env var"}
+{"id":"d99cc7ca7669","label":"claim"}
+{"id":"3415f1e56c0c","label":"claim"}
+{"id":"e7b062d6dfaa","label":"claim"}
+{"id":"1ae51e49ecc4","label":"claim"}
+{"id":"577b72fb5d84","label":"claim"}
+{"id":"3322431c385c","label":"not-claim","note":"generic barrel-file pattern, no specific path (C3)"}
+{"id":"a2bb15302360","label":"not-claim","note":"module-relative import ./logger.js"}
+{"id":"b3aaaa41a647","label":"not-claim","note":"slash word pair"}
+{"id":"f3cdc49cc536","label":"not-claim","note":"slash word pair"}
+{"id":"81aeb5115304","label":"claim"}
+{"id":"47564ea623e7","label":"claim"}
+{"id":"170f5efb04ce","label":"claim"}
+{"id":"ebcad6338c0a","label":"claim"}
+{"id":"b6fb33eab062","label":"claim"}
+{"id":"7744a911e09c","label":"claim"}
+{"id":"f5099f4b44e9","label":"claim"}
+{"id":"c07a122df87a","label":"claim"}
+{"id":"89cbae673c61","label":"claim"}
+{"id":"6954b7629d17","label":"claim"}
+{"id":"464412e05f5f","label":"claim"}
+{"id":"af6d3ac30a50","label":"claim"}
+{"id":"c8162473cfaa","label":"not-claim","note":"build output dist/cli.js (C2)"}
+{"id":"2ce63712670a","label":"claim","note":"run instruction; built-artifact arg (imageflow_tool precedent)"}
+{"id":"441e3a2c7a50","label":"claim"}
+{"id":"00a7cfe2479f","label":"claim"}
+{"id":"14001ddd1751","label":"claim"}
+{"id":"f77869ea201b","label":"claim"}
+{"id":"403ac74f207b","label":"claim"}
+{"id":"024d91658a30","label":"claim"}
+{"id":"83bfb0a438ac","label":"not-claim","note":"word chain app/server/dashboard/deployment code"}

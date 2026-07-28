@@ -39,7 +39,8 @@ function resolve(repoDir: string, cand: Candidate): [ClaimVerdict, string] {
       const p = join(repoDir, cand.value);
       try {
         const st = statSync(p);
-        if (cand.type === "directory" && !st.isDirectory()) return ["failed", "exists but is a file"];
+        if (cand.type === "directory" && !st.isDirectory())
+          return ["failed", "exists but is a file"];
         return ["verified", "exists"];
       } catch {
         return ["failed", "does not exist"];
@@ -72,9 +73,16 @@ function readJson(p: string): Record<string, unknown> | undefined {
 function detectPackageManagers(repoDir: string): Set<string> {
   const found = new Set<string>();
   const lockfiles: [string, string][] = [
-    ["pnpm-lock.yaml", "pnpm"], ["package-lock.json", "npm"], ["yarn.lock", "yarn"],
-    ["bun.lockb", "bun"], ["bun.lock", "bun"], ["poetry.lock", "poetry"], ["uv.lock", "uv"],
-    ["requirements.txt", "pip"], ["composer.lock", "composer"], ["Gemfile.lock", "bundler"],
+    ["pnpm-lock.yaml", "pnpm"],
+    ["package-lock.json", "npm"],
+    ["yarn.lock", "yarn"],
+    ["bun.lockb", "bun"],
+    ["bun.lock", "bun"],
+    ["poetry.lock", "poetry"],
+    ["uv.lock", "uv"],
+    ["requirements.txt", "pip"],
+    ["composer.lock", "composer"],
+    ["Gemfile.lock", "bundler"],
   ];
   for (const [f, pm] of lockfiles) if (existsSync(join(repoDir, f))) found.add(pm);
   const pkg = readJson(join(repoDir, "package.json"));
@@ -129,15 +137,36 @@ function checkRuntime(repoDir: string, value: string): [ClaimVerdict, string] {
 function checkEnvVar(repoDir: string, name: string): [ClaimVerdict, string] {
   for (const f of [".env.example", ".env.sample", ".env.template", ".env.defaults"]) {
     try {
-      if (readFileSync(join(repoDir, f), "utf8").includes(name)) return ["verified", `found in ${f}`];
+      if (readFileSync(join(repoDir, f), "utf8").includes(name))
+        return ["verified", `found in ${f}`];
     } catch {}
   }
   // Bounded source grep: top-level config/src files only, capped.
   const hit = grepShallow(repoDir, name, 400);
-  return hit ? ["verified", `referenced in ${hit}`] : ["unknown", "not found in env files or shallow grep"];
+  return hit
+    ? ["verified", `referenced in ${hit}`]
+    : ["unknown", "not found in env files or shallow grep"];
 }
 
-const GREP_EXTS = new Set([".ts", ".js", ".mjs", ".cjs", ".tsx", ".jsx", ".py", ".go", ".rs", ".rb", ".php", ".java", ".kt", ".yml", ".yaml", ".toml", ".json"]);
+const GREP_EXTS = new Set([
+  ".ts",
+  ".js",
+  ".mjs",
+  ".cjs",
+  ".tsx",
+  ".jsx",
+  ".py",
+  ".go",
+  ".rs",
+  ".rb",
+  ".php",
+  ".java",
+  ".kt",
+  ".yml",
+  ".yaml",
+  ".toml",
+  ".json",
+]);
 
 function grepShallow(repoDir: string, needle: string, maxFiles: number): string | undefined {
   const queue = [""];
@@ -194,15 +223,37 @@ function checkCommand(repoDir: string, line: string): [ClaimVerdict, string] {
   };
   if (["npm", "pnpm", "yarn", "bun"].includes(head)) {
     if (sub === "run" || sub === "run-script") return runScript(words[2]);
-    if (["install", "i", "ci", "add", "remove", "create", "init", "dlx", "exec", "up", "update", "publish", "link", "why", "audit", "outdated"].includes(sub))
+    if (
+      [
+        "install",
+        "i",
+        "ci",
+        "add",
+        "remove",
+        "create",
+        "init",
+        "dlx",
+        "exec",
+        "up",
+        "update",
+        "publish",
+        "link",
+        "why",
+        "audit",
+        "outdated",
+      ].includes(sub)
+    )
       return ["verified", `${head} builtin`];
     if (head === "yarn" || head === "pnpm" || head === "bun") return runScript(sub); // implicit run
-    if (head === "npm" && ["test", "t", "start", "stop", "restart"].includes(sub)) return runScript(sub === "t" ? "test" : sub);
+    if (head === "npm" && ["test", "t", "start", "stop", "restart"].includes(sub))
+      return runScript(sub === "t" ? "test" : sub);
     return ["unknown", `unrecognized ${head} subcommand`];
   }
   if (head === "npx") {
     const tool = words[1]?.replace(/^-y$|^--yes$/, "") ?? words[2] ?? "";
-    return deps[tool] ? ["verified", `${tool} in deps`] : ["unknown", `${tool} not in manifest deps (npx may fetch)`];
+    return deps[tool]
+      ? ["verified", `${tool} in deps`]
+      : ["unknown", `${tool} not in manifest deps (npx may fetch)`];
   }
   if (head === "make") {
     try {
@@ -216,15 +267,25 @@ function checkCommand(repoDir: string, line: string): [ClaimVerdict, string] {
       return ["failed", "no Makefile"];
     }
   }
-  if (head === "cargo") return existsSync(join(repoDir, "Cargo.toml")) ? ["verified", "Cargo.toml exists"] : ["failed", "no Cargo.toml"];
-  if (head === "go") return existsSync(join(repoDir, "go.mod")) ? ["verified", "go.mod exists"] : ["failed", "no go.mod"];
+  if (head === "cargo")
+    return existsSync(join(repoDir, "Cargo.toml"))
+      ? ["verified", "Cargo.toml exists"]
+      : ["failed", "no Cargo.toml"];
+  if (head === "go")
+    return existsSync(join(repoDir, "go.mod"))
+      ? ["verified", "go.mod exists"]
+      : ["failed", "no go.mod"];
   if (["pip", "pip3", "poetry", "uv", "pytest", "tox"].includes(head)) {
-    const py = ["pyproject.toml", "setup.py", "requirements.txt"].some((f) => existsSync(join(repoDir, f)));
+    const py = ["pyproject.toml", "setup.py", "requirements.txt"].some((f) =>
+      existsSync(join(repoDir, f)),
+    );
     return py ? ["verified", "python manifest exists"] : ["failed", "no python manifest"];
   }
   if (head && deps[head]) return ["verified", `${head} in deps`];
   if (head.startsWith("./")) {
-    return existsSync(join(repoDir, head)) ? ["verified", "script file exists"] : ["failed", `${head} missing`];
+    return existsSync(join(repoDir, head))
+      ? ["verified", "script file exists"]
+      : ["failed", `${head} missing`];
   }
   return ["unknown", `cannot statically resolve head "${head}"`];
 }
