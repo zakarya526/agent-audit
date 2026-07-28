@@ -11,21 +11,6 @@
 {"file":"zxlie/FeHelper:.cursor/rules/fh.mdc","line":9,"type":"file-path","value":"README.md","note":"asserted to describe plugin tools; CJK-adjacent"}
 {"file":"zxlie/FeHelper:.cursor/rules/fh.mdc","line":37,"type":"file-path","value":"options/index.html","note":"CJK-adjacent; module base ambiguous"}
 {"file":"jbetancur/react-data-table-component:CLAUDE.md","line":63,"type":"file-path","value":"apps/docs/src/pages/docs/comparisons.md","note":"basename with base stated at L35"}
-{"file":"graphframes/graphframes:AGENTS.md","line":33,"type":"shell-command","value":"build/sbt compile","note":"head contains slash — VALID_HEAD_RE rejects repo-relative script heads"}
-{"file":"graphframes/graphframes:AGENTS.md","line":34,"type":"shell-command","value":"build/sbt test","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":35,"type":"shell-command","value":"build/sbt \"testOnly *PregelSuite\"","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":36,"type":"shell-command","value":"build/sbt \"testOnly *PregelSuite -- -z 'test name pattern'\"","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":37,"type":"shell-command","value":"build/sbt scalafmtCheckAll","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":38,"type":"shell-command","value":"build/sbt scalafmtAll","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":39,"type":"shell-command","value":"build/sbt \"scalafixAll --check\"","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":40,"type":"shell-command","value":"build/sbt doc","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":41,"type":"shell-command","value":"build/sbt \"coverage test coverageReport\"","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":45,"type":"shell-command","value":"build/sbt -Dspark.version=3.5.7 test","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":46,"type":"shell-command","value":"build/sbt -Dspark.version=4.0.1 test","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":47,"type":"shell-command","value":"build/sbt -Dspark.version=4.1.0 test","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":126,"type":"shell-command","value":"build/sbt \"testOnly *PageRankSuite\"","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":127,"type":"shell-command","value":"build/sbt \"testOnly *GraphFrameSuite\"","note":"same"}
-{"file":"graphframes/graphframes:AGENTS.md","line":129,"type":"shell-command","value":"build/sbt \"testOnly org.graphframes.lib.*\"","note":"same"}
 {"file":"graphframes/graphframes:AGENTS.md","line":33,"type":"file-path","value":"build/sbt","note":"the sbt launcher script itself"}
 {"file":"graphframes/graphframes:AGENTS.md","line":76,"type":"file-path","value":"core/src/main/scala/org/graphframes/GraphFrame.scala","note":"basename with base at L75"}
 {"file":"graphframes/graphframes:AGENTS.md","line":81,"type":"file-path","value":"core/src/main/scala/org/graphframes/lib/Pregel.scala","note":"basename with base at L79"}

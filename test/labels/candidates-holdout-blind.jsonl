@@ -66,6 +66,18 @@
 {"id":"95c8738534d4","file":"jbetancur/react-data-table-component:CLAUDE.md","line":135,"type":"file-path","value":"patch/minor/major","sourceText":"section for the new version (the version the bump will produce — patch/minor/major of the current"}
 {"id":"91a7a03ad66f","file":"graphframes/graphframes:AGENTS.md","line":1,"type":"file-path","value":"AGENTS.md","sourceText":"AGENTS.md"}
 {"id":"7db53ae3528a","file":"graphframes/graphframes:AGENTS.md","line":13,"type":"file-path","value":"CI/build","sourceText":"modify CI/build configuration without explicit request"}
+{"id":"c3cad08f3e16","file":"graphframes/graphframes:AGENTS.md","line":33,"type":"shell-command","value":"build/sbt compile","sourceText":"build/sbt compile"}
+{"id":"f2e88c53cbf9","file":"graphframes/graphframes:AGENTS.md","line":34,"type":"shell-command","value":"build/sbt test","sourceText":"build/sbt test"}
+{"id":"6594bc55b38b","file":"graphframes/graphframes:AGENTS.md","line":35,"type":"shell-command","value":"build/sbt \"testOnly *PregelSuite\"","sourceText":"build/sbt \"testOnly *PregelSuite\""}
+{"id":"e589cd889084","file":"graphframes/graphframes:AGENTS.md","line":36,"type":"shell-command","value":"build/sbt \"testOnly *PregelSuite -- -z 'test name pattern'\"","sourceText":"build/sbt \"testOnly *PregelSuite -- -z 'test name pattern'\""}
+{"id":"f7cc56c3d14a","file":"graphframes/graphframes:AGENTS.md","line":37,"type":"shell-command","value":"build/sbt scalafmtCheckAll","sourceText":"build/sbt scalafmtCheckAll"}
+{"id":"1111b7301101","file":"graphframes/graphframes:AGENTS.md","line":38,"type":"shell-command","value":"build/sbt scalafmtAll","sourceText":"build/sbt scalafmtAll"}
+{"id":"b4c1522aee22","file":"graphframes/graphframes:AGENTS.md","line":39,"type":"shell-command","value":"build/sbt \"scalafixAll --check\"","sourceText":"build/sbt \"scalafixAll --check\""}
+{"id":"06ce3c7bb9db","file":"graphframes/graphframes:AGENTS.md","line":40,"type":"shell-command","value":"build/sbt doc","sourceText":"build/sbt doc"}
+{"id":"35305c629ad3","file":"graphframes/graphframes:AGENTS.md","line":41,"type":"shell-command","value":"build/sbt \"coverage test coverageReport\"","sourceText":"build/sbt \"coverage test coverageReport\""}
+{"id":"73f03dc1b7cb","file":"graphframes/graphframes:AGENTS.md","line":45,"type":"shell-command","value":"build/sbt -Dspark.version=3.5.7 test","sourceText":"build/sbt -Dspark.version=3.5.7 test"}
+{"id":"8cb403e253d2","file":"graphframes/graphframes:AGENTS.md","line":46,"type":"shell-command","value":"build/sbt -Dspark.version=4.0.1 test","sourceText":"build/sbt -Dspark.version=4.0.1 test"}
+{"id":"dfb960d7a0aa","file":"graphframes/graphframes:AGENTS.md","line":47,"type":"shell-command","value":"build/sbt -Dspark.version=4.1.0 test","sourceText":"build/sbt -Dspark.version=4.1.0 test"}
 {"id":"8d82e3068674","file":"graphframes/graphframes:AGENTS.md","line":56,"type":"file-path","value":"style/linting","sourceText":"Check style/linting"}
 {"id":"25342d8907ee","file":"graphframes/graphframes:AGENTS.md","line":64,"type":"shell-command","value":"pre-commit run all-files","sourceText":"pre-commit run all-files"}
 {"id":"cc3fe9912803","file":"graphframes/graphframes:AGENTS.md","line":75,"type":"directory","value":"core/src/main/scala/org/graphframes","sourceText":"core/src/main/scala/org/graphframes/"}
@@ -76,6 +88,9 @@
 {"id":"63086a2734ad","file":"graphframes/graphframes:AGENTS.md","line":92,"type":"directory","value":"core/src/main/scala-spark-4","sourceText":"core/src/main/scala-spark-4/"}
 {"id":"a6c50b65b7f4","file":"graphframes/graphframes:AGENTS.md","line":96,"type":"file-path","value":"src/dst","sourceText":"Vertices and edges are DataFrames with required schema (id column for vertices, src/dst for edges)"}
 {"id":"1d3016086330","file":"graphframes/graphframes:AGENTS.md","line":121,"type":"directory","value":"lib","sourceText":"lib/"}
+{"id":"1fbc74d93b95","file":"graphframes/graphframes:AGENTS.md","line":126,"type":"shell-command","value":"build/sbt \"testOnly *PageRankSuite\"","sourceText":"build/sbt \"testOnly *PageRankSuite\""}
+{"id":"1e51b61aca1c","file":"graphframes/graphframes:AGENTS.md","line":127,"type":"shell-command","value":"build/sbt \"testOnly *GraphFrameSuite\"","sourceText":"build/sbt \"testOnly *GraphFrameSuite\""}
+{"id":"71e89fa89f65","file":"graphframes/graphframes:AGENTS.md","line":129,"type":"shell-command","value":"build/sbt \"testOnly org.graphframes.lib.*\"","sourceText":"build/sbt \"testOnly org.graphframes.lib.*\""}
 {"id":"42fb2f3a4076","file":"graphframes/graphframes:AGENTS.md","line":140,"type":"directory","value":"core/src/main/scala","sourceText":"core/src/main/scala/"}
 {"id":"45d73a2b4e88","file":"graphframes/graphframes:AGENTS.md","line":145,"type":"directory","value":"python/graphframes","sourceText":"python/graphframes/"}
 {"id":"1284c3ae63ad","file":"graphframes/graphframes:AGENTS.md","line":147,"type":"directory","value":"python/tests","sourceText":"python/tests/"}

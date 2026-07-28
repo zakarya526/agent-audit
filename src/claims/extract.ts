@@ -323,6 +323,25 @@ function flattenBash(node: unknown, out: BashCommand[]): void {
 }
 
 const VALID_HEAD_RE = /^(?:\.?\.?\/)?[A-Za-z][\w.+-]*$/;
+
+/**
+ * Phase 1 bug-1 fix: allow repo-relative script heads (`build/sbt`,
+ * `bin/rails`, `./scripts/deploy.sh`) without letting prose word chains
+ * ("Add/remove/re-describe") parse as commands. Guards: `./`-prefixed heads
+ * may have up to 4 segments; bare slashed heads must be exactly two
+ * lowercase-starting segments; slash-word denylist entries never qualify.
+ */
+function validHead(head: string): boolean {
+  if (VALID_HEAD_RE.test(head)) return true;
+  if (!head.includes("/")) return false;
+  if (SLASH_WORD_DENYLIST.has(head.toLowerCase())) return false;
+  const rel = head.startsWith("./");
+  const segs = (rel ? head.slice(2) : head).split("/");
+  if (segs.length === 0 || segs.some((s) => !/^[A-Za-z_][\w.+-]*$/.test(s))) return false;
+  if (rel) return segs.length <= 4;
+  return segs.length === 2 && /^[a-z]/.test(segs[0] ?? "") && /^[a-z]/.test(segs[1] ?? "");
+}
+
 const OUTPUT_LINE_RE = /^[✓✔✗✘✖›→⚠│├└>|]|^\d+\s+(?:passing|failing|passed|failed|tests?)/u;
 /** DEV tuning: consumer-facing install framing ("Users install … with:"). */
 const CONSUMER_CTX_RE = /\busers?\b[^.!?]{0,60}\binstall|\binstallation\s*:/i;
@@ -362,8 +381,7 @@ function handleCommandLine(ctx: Ctx, raw: string, line: number, tagged: boolean)
     return;
   }
 
-  const headsOk =
-    commands.length > 0 && commands.every((c) => !c.head || VALID_HEAD_RE.test(c.head));
+  const headsOk = commands.length > 0 && commands.every((c) => !c.head || validHead(c.head));
   const nonGeneric = commands.filter((c) => c.head && !GENERIC_HEADS.has(baseName(c.head)));
   const genericWithRepoArg = commands.some(
     (c) =>
@@ -499,7 +517,7 @@ function handleInlineCode(node: InlineCode, ctx: Ctx, before: string, after: str
       commands = [];
     }
     const first = commands[0];
-    if (!first?.head || !VALID_HEAD_RE.test(first.head)) return;
+    if (!first?.head || !validHead(first.head)) return;
     const nonGeneric = commands.filter((c) => c.head && !GENERIC_HEADS.has(baseName(c.head)));
     const genericWithRepoArg = commands.some(
       (c) =>
