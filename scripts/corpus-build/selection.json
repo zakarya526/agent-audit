@@ -1,0 +1,224 @@
+[
+  {
+    "repo": "alibaba/hooks",
+    "format": "cursor-rules",
+    "paths": [
+      ".cursor/rules/git.mdc"
+    ],
+    "stars": 14970,
+    "license": "MIT",
+    "language": "TypeScript",
+    "branch": "master"
+  },
+  {
+    "repo": "google/benchmark",
+    "format": "agents-md",
+    "paths": [
+      "AGENTS.md"
+    ],
+    "stars": 10311,
+    "license": "Apache-2.0",
+    "language": "C++",
+    "branch": "main"
+  },
+  {
+    "repo": "zxlie/FeHelper",
+    "format": "cursor-rules",
+    "paths": [
+      ".cursor/rules/hs.mdc",
+      ".cursor/rules/fh.mdc"
+    ],
+    "stars": 5642,
+    "license": "MIT",
+    "language": "JavaScript",
+    "branch": "master"
+  },
+  {
+    "repo": "imazen/imageflow",
+    "format": "cursor-rules",
+    "paths": [
+      ".cursor/rules/ci.mdc",
+      ".cursor/rules/ffi.mdc"
+    ],
+    "stars": 4409,
+    "license": "AGPL-3.0",
+    "language": "Rust",
+    "branch": "main"
+  },
+  {
+    "repo": "nextdns/nextdns",
+    "format": "agents-md",
+    "paths": [
+      "AGENTS.md"
+    ],
+    "stars": 4107,
+    "license": "MIT",
+    "language": "Go",
+    "branch": "master"
+  },
+  {
+    "repo": "groupultra/telegram-search",
+    "format": "cursor-rules",
+    "paths": [
+      ".cursor/rules/db.mdc"
+    ],
+    "stars": 4039,
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "branch": "main"
+  },
+  {
+    "repo": "livestorejs/livestore",
+    "format": "cursor-rules",
+    "paths": [
+      ".cursor/rules/mcp.mdc"
+    ],
+    "stars": 3642,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "branch": "main"
+  },
+  {
+    "repo": "yanyiwu/nodejieba",
+    "format": "agents-md",
+    "paths": [
+      "AGENTS.md"
+    ],
+    "stars": 3234,
+    "license": "MIT",
+    "language": "JavaScript",
+    "branch": "master"
+  },
+  {
+    "repo": "DataDog/stratus-red-team",
+    "format": "agents-md",
+    "paths": [
+      "AGENTS.md"
+    ],
+    "stars": 2361,
+    "license": "Apache-2.0",
+    "language": "Go",
+    "branch": "main"
+  },
+  {
+    "repo": "jbetancur/react-data-table-component",
+    "format": "claude-md",
+    "paths": [
+      "CLAUDE.md"
+    ],
+    "stars": 2221,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "branch": "master"
+  },
+  {
+    "repo": "fsprojects/Paket",
+    "format": "claude-md",
+    "paths": [
+      "CLAUDE.md"
+    ],
+    "stars": 2085,
+    "license": "MIT",
+    "language": "F#",
+    "branch": "master"
+  },
+  {
+    "repo": "six2dez/burp-ai-agent",
+    "format": "claude-md",
+    "paths": [
+      "CLAUDE.md"
+    ],
+    "stars": 1374,
+    "license": "MIT",
+    "language": "Kotlin",
+    "branch": "main"
+  },
+  {
+    "repo": "graphframes/graphframes",
+    "format": "agents-md",
+    "paths": [
+      "AGENTS.md"
+    ],
+    "stars": 1196,
+    "license": "Apache-2.0",
+    "language": "Scala",
+    "branch": "main"
+  },
+  {
+    "repo": "PaloAltoNetworks/docusaurus-openapi-docs",
+    "format": "agents-md",
+    "paths": [
+      "AGENTS.md"
+    ],
+    "stars": 1097,
+    "license": "MIT",
+    "language": "TypeScript",
+    "branch": "main"
+  },
+  {
+    "repo": "bubblelabai/BubbleLab",
+    "format": "cursor-rules",
+    "paths": [
+      ".cursor/rules/api.mdc"
+    ],
+    "stars": 1094,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "branch": "main"
+  },
+  {
+    "repo": "Roznoshchik/Lurnby",
+    "format": "claude-md",
+    "paths": [
+      "CLAUDE.md"
+    ],
+    "stars": 702,
+    "license": "BSD-3-Clause",
+    "language": "JavaScript",
+    "branch": "main"
+  },
+  {
+    "repo": "DamianB-BitFlipper/proton-drive-sync",
+    "format": "agents-md",
+    "paths": [
+      "AGENTS.md"
+    ],
+    "stars": 667,
+    "license": "GPL-3.0",
+    "language": "TypeScript",
+    "branch": "main"
+  },
+  {
+    "repo": "Shlomob/ocmonitor-share",
+    "format": "claude-md",
+    "paths": [
+      "claude.md"
+    ],
+    "stars": 361,
+    "license": "MIT",
+    "language": "Python",
+    "branch": "main"
+  },
+  {
+    "repo": "warper-org/warper",
+    "format": "copilot-instructions",
+    "paths": [
+      "copilot-instructions.md"
+    ],
+    "stars": 306,
+    "license": "MIT",
+    "language": "TypeScript",
+    "branch": "main"
+  },
+  {
+    "repo": "narnia-sh/layrr",
+    "format": "claude-md",
+    "paths": [
+      "CLAUDE.md"
+    ],
+    "stars": 263,
+    "license": "MIT",
+    "language": "TypeScript",
+    "branch": "main"
+  }
+]

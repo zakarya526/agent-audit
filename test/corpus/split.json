@@ -1,0 +1,28 @@
+{
+  "rule": "sha256(repo@commit) asc within format; first round(0.4n) HOLDOUT; rebalance largest DEV group to reach 8",
+  "recordedAt": "2026-07-28",
+  "dev": [
+    "alibaba/hooks",
+    "imazen/imageflow",
+    "nextdns/nextdns",
+    "groupultra/telegram-search",
+    "livestorejs/livestore",
+    "DataDog/stratus-red-team",
+    "fsprojects/Paket",
+    "six2dez/burp-ai-agent",
+    "PaloAltoNetworks/docusaurus-openapi-docs",
+    "Roznoshchik/Lurnby",
+    "Shlomob/ocmonitor-share",
+    "warper-org/warper"
+  ],
+  "holdout": [
+    "google/benchmark",
+    "zxlie/FeHelper",
+    "yanyiwu/nodejieba",
+    "jbetancur/react-data-table-component",
+    "graphframes/graphframes",
+    "bubblelabai/BubbleLab",
+    "DamianB-BitFlipper/proton-drive-sync",
+    "narnia-sh/layrr"
+  ]
+}

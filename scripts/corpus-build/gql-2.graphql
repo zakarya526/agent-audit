@@ -1,0 +1,17 @@
+query {
+r0: repository(owner:"Usage:  gh search code <query> [flags]", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r1: repository(owner:"Vantiq", name:"vantiq-extension-sources") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r2: repository(owner:"viadee", name:"fue-mobile-angular-firebase-schulung") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r3: repository(owner:"ViewComfy", name:"ViewComfy") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r4: repository(owner:"vllm-project", name:"agentic-api") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r5: repository(owner:"Vxrpenter", name:"AIMania") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r6: repository(owner:"WangLabCSU", name:"bregr") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r7: repository(owner:"warper-org", name:"warper") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r8: repository(owner:"wgottwalt", name:"corsair-psu") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r9: repository(owner:"wictorwilen", name:"cocogen") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r10: repository(owner:"Xceptance", name:"neodymium") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r11: repository(owner:"yahiafarghaly", name:"PrettyOS") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r12: repository(owner:"yanyiwu", name:"nodejieba") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r13: repository(owner:"zcohen-nerd", name:"Fusion_System_Blocks") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r14: repository(owner:"zoxknez", name:"ai-coding-rules") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+}

@@ -1,0 +1,92 @@
+query {
+r0: repository(owner:"--extension string   Filter on file extension", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r1: repository(owner:"      --filename string    Filter on filename", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r2: repository(owner:"      --json fields        Output JSON with the specified fields", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r3: repository(owner:"      --language string    Filter results by language", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r4: repository(owner:"      --match strings      Restrict search to file contents or file path: {file|path}", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r5: repository(owner:"      --owner strings      Filter on owner", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r6: repository(owner:"      --size string        Filter on size range, in kilobytes", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r7: repository(owner:"  -L, --limit int          Maximum number of code results to fetch (default 30)", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r8: repository(owner:"  -q, --jq expression      Filter JSON output using a jq expression", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r9: repository(owner:"  -R, --repo strings       Filter on repository", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r10: repository(owner:"  -t, --template string    Format JSON output using a Go template; see \"gh help formatting\"", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r11: repository(owner:"  -w, --web                Open the search query in the web browser", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r12: repository(owner:"1amageek", name:"SwiftAgent") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r13: repository(owner:"1Password", name:"SCAM") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r14: repository(owner:"Agamberger", name:"CrazerArchive") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r15: repository(owner:"alperhankendi", name:"Ctxo") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r16: repository(owner:"altus4", name:"api") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r17: repository(owner:"andreistefanciprian", name:"urlshortener") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r18: repository(owner:"arnica", name:"depsguard") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r19: repository(owner:"Aurealibe", name:"claude-config") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r20: repository(owner:"AxaFrance", name:"webengine-dotnet") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r21: repository(owner:"baimard", name:"gestion") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r22: repository(owner:"bal-spec", name:"sillytavern-character-memory") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r23: repository(owner:"Barrixar", name:"copilot-instructions.md") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r24: repository(owner:"bbc", name:"bug") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r25: repository(owner:"BNETDocs", name:"bnetdocs-web") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r26: repository(owner:"broadinstitute", name:"delphy") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r27: repository(owner:"brookstalley", name:"cordyceps") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r28: repository(owner:"bwz96sco", name:"or_llm_agent") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r29: repository(owner:"camptocamp", name:"geospatial-sdk") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r30: repository(owner:"caol64", name:"omni-article-markdown") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r31: repository(owner:"chartbrew", name:"chartbrew") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r32: repository(owner:"charyou", name:"SoraVault") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r33: repository(owner:"chasinglogic", name:"dfm") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r34: repository(owner:"chili-publish", name:"grafx-documentation") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r35: repository(owner:"chungbinb", name:"ycIDE-electron") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r36: repository(owner:"ckotzbauer", name:"vulnerability-operator") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r37: repository(owner:"CodeChamp-Dev", name:"CineCircle") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r38: repository(owner:"Coin-Market-Man", name:"hypertracker-skills") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r39: repository(owner:"comonicon", name:"Comonicon.jl") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r40: repository(owner:"DamianB-BitFlipper", name:"proton-drive-sync") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r41: repository(owner:"DataDog", name:"stratus-red-team") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r42: repository(owner:"davraamides", name:"todotxt-mode") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r43: repository(owner:"decentraland", name:"events") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r44: repository(owner:"diegomancassola23", name:"d365fo.MCP") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r45: repository(owner:"diffblue", name:"cbmc") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r46: repository(owner:"digitalpetri", name:"opc-ua-demo-server") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r47: repository(owner:"divyeshg94", name:"copilot-dotnet-azure-playbook") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r48: repository(owner:"drvoss", name:"everything-copilot-cli") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r49: repository(owner:"Ecierge", name:"Ecierge.Uno") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r50: repository(owner:"edwnh", name:"dqmc") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r51: repository(owner:"Endle", name:"fireSeqSearch") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r52: repository(owner:"energypilot-io", name:"energypilot-io") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r53: repository(owner:"entelect-incubator", name:".NET") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r54: repository(owner:"exoscale", name:"cli") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r55: repository(owner:"eyalamirmusic", name:"cpp_data_structures") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r56: repository(owner:"fabkury", name:"p3a") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r57: repository(owner:"Fannon", name:"search-bookmarks-history-and-tabs") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r58: repository(owner:"fivetaku", name:"llm-wiki") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r59: repository(owner:"Flags:", name:undefined) { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r60: repository(owner:"fredhakon", name:"Voice-Control") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r61: repository(owner:"fsprojects", name:"Paket") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r62: repository(owner:"Gerstep", name:"HumanCompiler") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r63: repository(owner:"gogpu", name:"gg") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r64: repository(owner:"google", name:"benchmark") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r65: repository(owner:"GoogleContainerTools", name:"config-sync") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r66: repository(owner:"graphframes", name:"graphframes") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r67: repository(owner:"gridsingularity", name:"gsy-decentralized-exchange") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r68: repository(owner:"hackclub", name:"hackatime") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r69: repository(owner:"harness", name:"mcp-server") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r70: repository(owner:"Hawkynt", name:"2dimagefilter") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r71: repository(owner:"hectcastro", name:"gh-metrics") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r72: repository(owner:"hellooops", name:"vscode-edi-support") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r73: repository(owner:"hezhijie0327", name:"GFWList2PAC") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r74: repository(owner:"hitomedia", name:".github") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r75: repository(owner:"hoanghaiKSNK", name:"report-format-skill-kit") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r76: repository(owner:"hoangsonww", name:"JWT-Module") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r77: repository(owner:"honishi", name:"Hakumai") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r78: repository(owner:"HorusGoul", name:"eslint-plugin-react-render-types") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r79: repository(owner:"hschne", name:"puny-monitor") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r80: repository(owner:"hughjonesd", name:"huxtable") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r81: repository(owner:"hypervel", name:"components") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r82: repository(owner:"J-D-3", name:"density-clustering") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r83: repository(owner:"janderswag", name:"docuchat.app") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r84: repository(owner:"jaychempan", name:"coding-with-beat") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r85: repository(owner:"jbetancur", name:"react-data-table-component") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r86: repository(owner:"jcmagpantay", name:"akomi") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r87: repository(owner:"jmandel", name:"health-skillz") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r88: repository(owner:"JoeStrout", name:"miniscript2") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+r89: repository(owner:"Joouis", name:"agent-maestro") { nameWithOwner stargazerCount primaryLanguage{name} licenseInfo{spdxId} defaultBranchRef{name} }
+}

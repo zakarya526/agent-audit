@@ -1,0 +1,358 @@
+{
+  "fetchedAt": "2026-07-28",
+  "selectionRule": "scripts/corpus-build/select.mjs",
+  "repos": [
+    {
+      "repo": "alibaba/hooks",
+      "url": "https://github.com/alibaba/hooks",
+      "commit": "a323dcc86a90522aeb27689b49916e81cceefae7",
+      "format": "cursor-rules",
+      "stars": 14970,
+      "license": "MIT",
+      "language": "TypeScript",
+      "files": [
+        {
+          "sourcePath": ".cursor/rules/git.mdc",
+          "local": "alibaba__hooks__.cursor__rules__git.mdc",
+          "lines": 111,
+          "bytes": 3145
+        }
+      ]
+    },
+    {
+      "repo": "google/benchmark",
+      "url": "https://github.com/google/benchmark",
+      "commit": "2b0bff7444a8df460daab2e5af18bce45ca00657",
+      "format": "agents-md",
+      "stars": 10311,
+      "license": "Apache-2.0",
+      "language": "C++",
+      "files": [
+        {
+          "sourcePath": "AGENTS.md",
+          "local": "google__benchmark__AGENTS.md",
+          "lines": 45,
+          "bytes": 1716
+        }
+      ]
+    },
+    {
+      "repo": "zxlie/FeHelper",
+      "url": "https://github.com/zxlie/FeHelper",
+      "commit": "cc3aa4bb7f891a209cfa605ead2b45eb3ba8ad46",
+      "format": "cursor-rules",
+      "stars": 5642,
+      "license": "MIT",
+      "language": "JavaScript",
+      "files": [
+        {
+          "sourcePath": ".cursor/rules/hs.mdc",
+          "local": "zxlie__FeHelper__.cursor__rules__hs.mdc",
+          "lines": 53,
+          "bytes": 3183
+        },
+        {
+          "sourcePath": ".cursor/rules/fh.mdc",
+          "local": "zxlie__FeHelper__.cursor__rules__fh.mdc",
+          "lines": 46,
+          "bytes": 2444
+        }
+      ]
+    },
+    {
+      "repo": "imazen/imageflow",
+      "url": "https://github.com/imazen/imageflow",
+      "commit": "7cbe26be6afc15b00a276c7f06558b0880b4108a",
+      "format": "cursor-rules",
+      "stars": 4409,
+      "license": "AGPL-3.0",
+      "language": "Rust",
+      "files": [
+        {
+          "sourcePath": ".cursor/rules/ci.mdc",
+          "local": "imazen__imageflow__.cursor__rules__ci.mdc",
+          "lines": 113,
+          "bytes": 28167
+        },
+        {
+          "sourcePath": ".cursor/rules/ffi.mdc",
+          "local": "imazen__imageflow__.cursor__rules__ffi.mdc",
+          "lines": 13,
+          "bytes": 602
+        }
+      ]
+    },
+    {
+      "repo": "nextdns/nextdns",
+      "url": "https://github.com/nextdns/nextdns",
+      "commit": "cd213c985a44dc83bfd53a2d83d4b59f3cfeff5a",
+      "format": "agents-md",
+      "stars": 4107,
+      "license": "MIT",
+      "language": "Go",
+      "files": [
+        {
+          "sourcePath": "AGENTS.md",
+          "local": "nextdns__nextdns__AGENTS.md",
+          "lines": 99,
+          "bytes": 4805
+        }
+      ]
+    },
+    {
+      "repo": "groupultra/telegram-search",
+      "url": "https://github.com/groupultra/telegram-search",
+      "commit": "c22ac354a66f3d9f594aec7c0bd49751c0aac0d1",
+      "format": "cursor-rules",
+      "stars": 4039,
+      "license": "AGPL-3.0",
+      "language": "TypeScript",
+      "files": [
+        {
+          "sourcePath": ".cursor/rules/db.mdc",
+          "local": "groupultra__telegram-search__.cursor__rules__db.mdc",
+          "lines": 38,
+          "bytes": 1460
+        }
+      ]
+    },
+    {
+      "repo": "livestorejs/livestore",
+      "url": "https://github.com/livestorejs/livestore",
+      "commit": "6fff977115465f096e4e04f4b80da622ea693a5f",
+      "format": "cursor-rules",
+      "stars": 3642,
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "files": [
+        {
+          "sourcePath": ".cursor/rules/mcp.mdc",
+          "local": "livestorejs__livestore__.cursor__rules__mcp.mdc",
+          "lines": 11,
+          "bytes": 375
+        }
+      ]
+    },
+    {
+      "repo": "yanyiwu/nodejieba",
+      "url": "https://github.com/yanyiwu/nodejieba",
+      "commit": "99a3e8147237b983c9068213405a8f0edb340421",
+      "format": "agents-md",
+      "stars": 3234,
+      "license": "MIT",
+      "language": "JavaScript",
+      "files": [
+        {
+          "sourcePath": "AGENTS.md",
+          "local": "yanyiwu__nodejieba__AGENTS.md",
+          "lines": 7,
+          "bytes": 211
+        }
+      ]
+    },
+    {
+      "repo": "DataDog/stratus-red-team",
+      "url": "https://github.com/DataDog/stratus-red-team",
+      "commit": "ce118cca1fffc1cc67322d7be83df6d8ff5e8343",
+      "format": "agents-md",
+      "stars": 2361,
+      "license": "Apache-2.0",
+      "language": "Go",
+      "files": [
+        {
+          "sourcePath": "AGENTS.md",
+          "local": "DataDog__stratus-red-team__AGENTS.md",
+          "lines": 21,
+          "bytes": 708
+        }
+      ]
+    },
+    {
+      "repo": "jbetancur/react-data-table-component",
+      "url": "https://github.com/jbetancur/react-data-table-component",
+      "commit": "c7a8537bb5e3eafda7593e38c4810e891dd27e3c",
+      "format": "claude-md",
+      "stars": 2221,
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "files": [
+        {
+          "sourcePath": "CLAUDE.md",
+          "local": "jbetancur__react-data-table-component__CLAUDE.md",
+          "lines": 150,
+          "bytes": 6987
+        }
+      ]
+    },
+    {
+      "repo": "fsprojects/Paket",
+      "url": "https://github.com/fsprojects/Paket",
+      "commit": "3b63da856fa6d6f441d43b9dc2aa64e6ad10fe62",
+      "format": "claude-md",
+      "stars": 2085,
+      "license": "MIT",
+      "language": "F#",
+      "files": [
+        {
+          "sourcePath": "CLAUDE.md",
+          "local": "fsprojects__Paket__CLAUDE.md",
+          "lines": 108,
+          "bytes": 4627
+        }
+      ]
+    },
+    {
+      "repo": "six2dez/burp-ai-agent",
+      "url": "https://github.com/six2dez/burp-ai-agent",
+      "commit": "cc3122b690cd15488195f7265ec4209833138d8d",
+      "format": "claude-md",
+      "stars": 1374,
+      "license": "MIT",
+      "language": "Kotlin",
+      "files": [
+        {
+          "sourcePath": "CLAUDE.md",
+          "local": "six2dez__burp-ai-agent__CLAUDE.md",
+          "lines": 67,
+          "bytes": 3172
+        }
+      ]
+    },
+    {
+      "repo": "graphframes/graphframes",
+      "url": "https://github.com/graphframes/graphframes",
+      "commit": "926e9d9b4932398f0d5a4ff51f04513fbb315d61",
+      "format": "agents-md",
+      "stars": 1196,
+      "license": "Apache-2.0",
+      "language": "Scala",
+      "files": [
+        {
+          "sourcePath": "AGENTS.md",
+          "local": "graphframes__graphframes__AGENTS.md",
+          "lines": 179,
+          "bytes": 7952
+        }
+      ]
+    },
+    {
+      "repo": "PaloAltoNetworks/docusaurus-openapi-docs",
+      "url": "https://github.com/PaloAltoNetworks/docusaurus-openapi-docs",
+      "commit": "d6b33f91da4866a851476304e48ee9e6b3fef627",
+      "format": "agents-md",
+      "stars": 1097,
+      "license": "MIT",
+      "language": "TypeScript",
+      "files": [
+        {
+          "sourcePath": "AGENTS.md",
+          "local": "PaloAltoNetworks__docusaurus-openapi-docs__AGENTS.md",
+          "lines": 212,
+          "bytes": 7952
+        }
+      ]
+    },
+    {
+      "repo": "bubblelabai/BubbleLab",
+      "url": "https://github.com/bubblelabai/BubbleLab",
+      "commit": "e64b2469659b72156ca02a767e38cf73913c40d7",
+      "format": "cursor-rules",
+      "stars": 1094,
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "files": [
+        {
+          "sourcePath": ".cursor/rules/api.mdc",
+          "local": "bubblelabai__BubbleLab__.cursor__rules__api.mdc",
+          "lines": 9,
+          "bytes": 439
+        }
+      ]
+    },
+    {
+      "repo": "Roznoshchik/Lurnby",
+      "url": "https://github.com/Roznoshchik/Lurnby",
+      "commit": "5479480fa6f681de5524a206f4ae32932f82b81f",
+      "format": "claude-md",
+      "stars": 702,
+      "license": "BSD-3-Clause",
+      "language": "JavaScript",
+      "files": [
+        {
+          "sourcePath": "CLAUDE.md",
+          "local": "Roznoshchik__Lurnby__CLAUDE.md",
+          "lines": 274,
+          "bytes": 10102
+        }
+      ]
+    },
+    {
+      "repo": "DamianB-BitFlipper/proton-drive-sync",
+      "url": "https://github.com/DamianB-BitFlipper/proton-drive-sync",
+      "commit": "9e93d2b65afc77c9c19ab0ec59f3ef4ebf29be0b",
+      "format": "agents-md",
+      "stars": 667,
+      "license": "GPL-3.0",
+      "language": "TypeScript",
+      "files": [
+        {
+          "sourcePath": "AGENTS.md",
+          "local": "DamianB-BitFlipper__proton-drive-sync__AGENTS.md",
+          "lines": 204,
+          "bytes": 6755
+        }
+      ]
+    },
+    {
+      "repo": "Shlomob/ocmonitor-share",
+      "url": "https://github.com/Shlomob/ocmonitor-share",
+      "commit": "331d5ae4724bb6bd4e3303eb8031467e147c9e87",
+      "format": "claude-md",
+      "stars": 361,
+      "license": "MIT",
+      "language": "Python",
+      "files": [
+        {
+          "sourcePath": "claude.md",
+          "local": "Shlomob__ocmonitor-share__claude.md",
+          "lines": 214,
+          "bytes": 8641
+        }
+      ]
+    },
+    {
+      "repo": "warper-org/warper",
+      "url": "https://github.com/warper-org/warper",
+      "commit": "699ee870c2f0f7f089c4c769367e133cb7c815c8",
+      "format": "copilot-instructions",
+      "stars": 306,
+      "license": "MIT",
+      "language": "TypeScript",
+      "files": [
+        {
+          "sourcePath": "copilot-instructions.md",
+          "local": "warper-org__warper__copilot-instructions.md",
+          "lines": 224,
+          "bytes": 7048
+        }
+      ]
+    },
+    {
+      "repo": "narnia-sh/layrr",
+      "url": "https://github.com/narnia-sh/layrr",
+      "commit": "e4e7a0ab972d3df4f5acc6a5929f36f3def89c59",
+      "format": "claude-md",
+      "stars": 263,
+      "license": "MIT",
+      "language": "TypeScript",
+      "files": [
+        {
+          "sourcePath": "CLAUDE.md",
+          "local": "narnia-sh__layrr__CLAUDE.md",
+          "lines": 45,
+          "bytes": 1384
+        }
+      ]
+    }
+  ]
+}
