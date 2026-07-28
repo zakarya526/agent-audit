@@ -51,5 +51,6 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/zakarya526/agent-audit.git"
-  }
+  },
+  "packageManager": "pnpm@10.28.2"
 }
