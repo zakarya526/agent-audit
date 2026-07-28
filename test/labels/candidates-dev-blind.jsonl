@@ -28,7 +28,9 @@
 {"id":"a0e76378866a","file":"alibaba/hooks:.cursor/rules/git.mdc","line":46,"type":"file-path","value":"deps/package-name-version","sourceText":"deps/package-name-version"}
 {"id":"130b561a4737","file":"alibaba/hooks:.cursor/rules/git.mdc","line":47,"type":"file-path","value":"deps/upgrade-react-19","sourceText":"deps/upgrade-react-19"}
 {"id":"6096faa65d88","file":"alibaba/hooks:.cursor/rules/git.mdc","line":48,"type":"file-path","value":"deps/update-dependencies","sourceText":"deps/update-dependencies"}
-{"id":"bc4818e5d031","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":8,"type":"directory","value":".github/workflows/ci.yml","sourceText":".github/workflows/ci.yml"}
+{"id":"9591a90d2851","file":"alibaba/hooks:.cursor/rules/git.mdc","line":89,"type":"shell-command","value":"> Submitted by Cursor","sourceText":"> Submitted by Cursor"}
+{"id":"2d533ed63840","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":8,"type":"file-path","value":".github/workflows/ci.yml","sourceText":".github/workflows/ci.yml"}
+{"id":"73e20281afd2","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":8,"type":"directory","value":"ci","sourceText":"ci/"}
 {"id":"c72bc0c9adf6","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":13,"type":"file-path","value":"houseabsolute/actions-rust-cross","sourceText":"houseabsolute/actions-rust-cross"}
 {"id":"78ffa99e8617","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":15,"type":"shell-command","value":"cargo test","sourceText":"cargo test"}
 {"id":"14af3c95addd","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":16,"type":"file-path","value":"ci/check-glibc.sh","sourceText":"ci/check-glibc.sh"}
@@ -38,7 +40,9 @@
 {"id":"8b2f62cf9497","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":19,"type":"file-path","value":"ci/pack_artifacts.sh","sourceText":"ci/pack_artifacts.sh"}
 {"id":"557bdd45b6ea","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":20,"type":"directory","value":"ci/pack_nuget","sourceText":"ci/pack_nuget/"}
 {"id":"0a3ac4f5301c","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":21,"type":"directory","value":"artifacts/nuget","sourceText":"artifacts/nuget/"}
+{"id":"cc6d9b76692c","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":21,"type":"file-path","value":"pack.sh","sourceText":"pack.sh"}
 {"id":"cf300342fa34","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":21,"type":"file-path","value":"static/MUSL","sourceText":") for each build matrix entry (excluding static/MUSL builds). Output to"}
+{"id":"513a76cd9f0b","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":22,"type":"file-path","value":"pack_meta.sh","sourceText":"pack_meta.sh"}
 {"id":"f31830730f31","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":23,"type":"file-path","value":"docker/build-push-action","sourceText":"docker/build-push-action"}
 {"id":"134fb95fc460","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":23,"type":"file-path","value":"imazen/imageflow_tool","sourceText":"imazen/imageflow_tool"}
 {"id":"4f11bee61fd4","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":23,"type":"file-path","value":"imazen/imageflow_tool-arm64","sourceText":"imazen/imageflow_tool-arm64"}
@@ -47,33 +51,44 @@
 {"id":"2c6e6e78af27","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":33,"type":"env-var","value":"LIBIMAGEFLOW_DYNAMIC","sourceText":"LIBIMAGEFLOW_DYNAMIC"}
 {"id":"99be6d2dc145","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":33,"type":"env-var","value":"TAG_SHA_SUFFIX","sourceText":"TAG_SHA_SUFFIX"}
 {"id":"81959b930e16","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":33,"type":"env-var","value":"TARGET_DIR","sourceText":"TARGET_DIR"}
-{"id":"2d533ed63840","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":36,"type":"file-path","value":".github/workflows/ci.yml","sourceText":".github/workflows/ci.yml"}
 {"id":"66180f3072f3","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":40,"type":"file-path","value":"ci/pack_nuget/pack.sh","sourceText":"ci/pack_nuget/pack.sh"}
 {"id":"bd42016cfb77","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":41,"type":"file-path","value":"ci/pack_nuget/pack_meta.sh","sourceText":"ci/pack_nuget/pack_meta.sh"}
 {"id":"c4cc1e7db329","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":42,"type":"file-path","value":"ci/pack_nuget/upload_nuget.sh","sourceText":"ci/pack_nuget/upload_nuget.sh"}
 {"id":"07ba7509404f","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":43,"type":"file-path","value":"ci/pack_nuget/tests/run_all_tests.sh","sourceText":"ci/pack_nuget/tests/run_all_tests.sh"}
+{"id":"78b094d52d90","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":45,"type":"directory","value":"cloud","sourceText":"cloud/"}
+{"id":"e1bed7f4e770","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":45,"type":"directory","value":"nixtools","sourceText":"nixtools/"}
+{"id":"7212cdca37a7","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":45,"type":"directory","value":"packaging_extras","sourceText":"packaging_extras/"}
+{"id":"0680c42ad0cd","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":45,"type":"directory","value":"wintools","sourceText":"wintools/"}
 {"id":"346277dfc940","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":51,"type":"file-path","value":"build/test","sourceText":"cargo build/test"}
 {"id":"2931ffa7adbe","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":51,"type":"shell-command","value":"cargo build/test","sourceText":"cargo build/test"}
+{"id":"c5797e9754c6","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":51,"type":"file-path","value":"check-glibc.sh","sourceText":"check-glibc.sh"}
 {"id":"6325d3ab8d89","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":51,"type":"shell-command","value":"cross build/test","sourceText":"cross build/test"}
 {"id":"8552b74ca37b","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":51,"type":"env-var","value":"REL_BINARIES_DIR","sourceText":"REL_BINARIES_DIR"}
+{"id":"ba9b8df47644","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":52,"type":"file-path","value":"pack_artifacts.sh","sourceText":"pack_artifacts.sh"}
 {"id":"babab7cc77c3","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":52,"type":"file-path","value":"pack_nuget/pack.sh","sourceText":"pack_nuget/pack.sh"}
+{"id":"86fb25623f1d","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":52,"type":"directory","value":"release","sourceText":"release/"}
 {"id":"e520117d6acd","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":53,"type":"directory","value":"artifacts","sourceText":"./artifacts/"}
+{"id":"af047d29646b","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":53,"type":"directory","value":"mkdir","sourceText":"mkdir"}
 {"id":"16c4c5390225","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":53,"type":"file-path","value":"upload/download","sourceText":"), Packaging scripts       | Artifact upload/download steps                                                                  |\n|"}
 {"id":"e126b85d016d","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":55,"type":"env-var","value":"REL_NUGET_ARCHIVE_DIR","sourceText":"REL_NUGET_ARCHIVE_DIR"}
-{"id":"73e20281afd2","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":57,"type":"directory","value":"ci","sourceText":"./ci/"}
+{"id":"32fe83d1f484","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":56,"type":"file-path","value":"upload_nuget.sh","sourceText":"upload_nuget.sh"}
 {"id":"87caf2939d9e","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":58,"type":"directory","value":"docker/imageflow_tool","sourceText":"./docker/imageflow_tool/"}
 {"id":"9aa5b83f686a","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":58,"type":"file-path","value":"Dockerfile","sourceText":"| Contains Dockerfile and context (copied binary) for building the tool image.                           | Repo, CI Step (copy binary)                 | Docker build steps                                                                              |"}
+{"id":"b2f06a62d8eb","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":64,"type":"shell-command","value":"echo \"VAR=value\" >> $GITHUB_ENV","sourceText":"echo \"VAR=value\" >> $GITHUB_ENV"}
 {"id":"6e0015091554","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":64,"type":"env-var","value":"IMAGEFLOW_TOOL","sourceText":"IMAGEFLOW_TOOL"}
 {"id":"c35d6a1a8586","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":65,"type":"directory","value":"target","sourceText":"./target/"}
 {"id":"b96141b4c1f6","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":66,"type":"shell-command","value":"chmod +x","sourceText":"chmod +x"}
 {"id":"c4caf7cb406a","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":68,"type":"shell-command","value":"cargo build","sourceText":"cargo build"}
 {"id":"1b0bab383b2a","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":68,"type":"shell-command","value":"cross build","sourceText":"cross build"}
+{"id":"63dd968d1c97","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":75,"type":"env-var","value":"PROFILE","sourceText":"PROFILE"}
+{"id":"f5821493665a","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":76,"type":"directory","value":".nupkg","sourceText":".nupkg"}
 {"id":"f3f895c13825","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":76,"type":"env-var","value":"REL_NUGET_OUTPUT_DIR","sourceText":"REL_NUGET_OUTPUT_DIR"}
 {"id":"cf388f8237c4","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":77,"type":"env-var","value":"IMAGEFLOW_RELEASE_BUCKET","sourceText":"IMAGEFLOW_RELEASE_BUCKET"}
 {"id":"e1be0c9ecd58","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":78,"type":"env-var","value":"HTTPS_IMAGEFLOW_BUCKET","sourceText":"HTTPS_IMAGEFLOW_BUCKET"}
 {"id":"bb03e66382be","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":78,"type":"env-var","value":"IMAGEFLOW_RELEASE_BUCKET_REGION","sourceText":"IMAGEFLOW_RELEASE_BUCKET_REGION"}
 {"id":"1f4a170d2622","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":79,"type":"file-path","value":"Cargo/Cross","sourceText":"| Cargo/Cross commands,"}
 {"id":"60a206d6c749","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":79,"type":"shell-command","value":"contains(matrix.target, 'musl')","sourceText":"contains(matrix.target, 'musl')"}
+{"id":"850dddc583a3","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":80,"type":"env-var","value":"EXTENSION","sourceText":"EXTENSION"}
 {"id":"d5e244cf6c43","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":81,"type":"file-path","value":"upload/verification","sourceText":", Artifact upload/verification steps,"}
 {"id":"83d262f94e67","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":82,"type":"file-path","value":"naming/metadata","sourceText":"(for naming/metadata)                                                                                                                                                                   |\n|"}
 {"id":"d11bd5d53e15","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":83,"type":"file-path","value":"building/testing","sourceText":"should be used for building/testing.                                                         |"}
@@ -99,6 +114,7 @@
 {"id":"56a4c0e11652","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":99,"type":"file-path","value":"pack_nuget/pack_meta.sh","sourceText":"pack_nuget/pack_meta.sh"}
 {"id":"a547e81f8106","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":99,"type":"shell-command","value":"Set more env vars","sourceText":"Set more env vars"}
 {"id":"b44e73982d76","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":102,"type":"shell-command","value":"Verify artifacts","sourceText":"Verify artifacts"}
+{"id":"72821a20a494","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":103,"type":"file-path","value":"build.rs","sourceText":"build.rs"}
 {"id":"6aa8a8fc5bea","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":103,"type":"env-var","value":"CI_REPO","sourceText":"CI_REPO"}
 {"id":"55f9073edb68","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":103,"type":"env-var","value":"CI_TAG","sourceText":"CI_TAG"}
 {"id":"e6d0a7a3e46c","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":103,"type":"file-path","value":"imageflow_core/build.rs","sourceText":"imageflow_core/build.rs"}
@@ -115,8 +131,9 @@
 {"id":"c69aaaaf8398","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":112,"type":"directory","value":"dotnet/nuget/meta","sourceText":"Here's a new idea. Let's completely migrate away from use of bash for nuget. We'll use dotnet tooling for everything, using properties for version, filename, properties, etc. We'll put everything that is the same between nuget packages in a shared .targets file in /dotnet/nuget/shared, and have a se"}
 {"id":"25090a91f569","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":112,"type":"directory","value":"dotnet/nuget/native","sourceText":"Here's a new idea. Let's completely migrate away from use of bash for nuget. We'll use dotnet tooling for everything, using properties for version, filename, properties, etc. We'll put everything that is the same between nuget packages in a shared .targets file in /dotnet/nuget/shared, and have a se"}
 {"id":"d2335b43fb42","file":"imazen/imageflow:.cursor/rules/ffi.mdc","line":6,"type":"file-path","value":"sending/recieving","sourceText":"Imageflow offers a very stable ABI, focused on sending/recieving JSON and byte buffers in conjuction with an endpoint string. There are wrappers in C# (the main one), go, node, elixr, and more. Keeping these wrappers up-to-date with the latest JSON features is difficult, and the nature of the JSON g"}
-{"id":"c499f3b4f5a9","file":"imazen/imageflow:.cursor/rules/ffi.mdc","line":8,"type":"file-path","value":"@/imageflow_core/src/context_method.rs","sourceText":"For the HTTP-like endpoint names, see @/imageflow_core/src/context_method.rs"}
-{"id":"444e3c63c948","file":"imazen/imageflow:.cursor/rules/ffi.mdc","line":10,"type":"file-path","value":"@/imageflow_abi/src/lib.rs","sourceText":"For the FFI ABI, read @/imageflow_abi/src/lib.rs and"}
+{"id":"36885c2961bf","file":"imazen/imageflow:.cursor/rules/ffi.mdc","line":8,"type":"file-path","value":"imageflow_core/src/context_method.rs","sourceText":"For the HTTP-like endpoint names, see @/imageflow_core/src/context_method.rs"}
+{"id":"19eabe765bdf","file":"imazen/imageflow:.cursor/rules/ffi.mdc","line":10,"type":"file-path","value":"bindings/headers/imageflow_default.h","sourceText":"mdc:bindings/headers/imageflow_default.h"}
+{"id":"86932119d521","file":"imazen/imageflow:.cursor/rules/ffi.mdc","line":10,"type":"file-path","value":"imageflow_abi/src/lib.rs","sourceText":"For the FFI ABI, read @/imageflow_abi/src/lib.rs and"}
 {"id":"f87f5ebfe0cc","file":"nextdns/nextdns:AGENTS.md","line":5,"type":"file-path","value":"github.com/nextdns/nextdns","sourceText":"github.com/nextdns/nextdns"}
 {"id":"be67d5f10769","file":"nextdns/nextdns:AGENTS.md","line":6,"type":"runtime-version","value":"go@1.26","sourceText":"go 1.26"}
 {"id":"4ee8c1ee60c9","file":"nextdns/nextdns:AGENTS.md","line":14,"type":"file-path","value":"DNS/query","sourceText":"Avoid adding telemetry or logging sensitive DNS/query data unless explicitly required."}
@@ -132,16 +149,22 @@
 {"id":"40df6c710c3f","file":"nextdns/nextdns:AGENTS.md","line":85,"type":"file-path","value":"build/release","sourceText":"Use for workflow updates, build/release pipeline changes, and automation configuration."}
 {"id":"cf034ee01bc5","file":"groupultra/telegram-search:.cursor/rules/db.mdc","line":13,"type":"file-path","value":"packages/core/src/schemas","sourceText":"packages/core/src/schemas"}
 {"id":"a5e7fa819028","file":"groupultra/telegram-search:.cursor/rules/db.mdc","line":15,"type":"file-path","value":"schema/models","sourceText":"TS schema/models."}
+{"id":"d40995aedeef","file":"groupultra/telegram-search:.cursor/rules/db.mdc","line":16,"type":"directory","value":"drizzle","sourceText":"drizzle/"}
+{"id":"14c8b10c8cfb","file":"groupultra/telegram-search:.cursor/rules/db.mdc","line":17,"type":"directory","value":"sql","sourceText":"sql/"}
 {"id":"c7153a3a3ca7","file":"groupultra/telegram-search:.cursor/rules/db.mdc","line":22,"type":"package-manager","value":"pnpm","sourceText":"pnpm run db:generate"}
 {"id":"dc94ec392671","file":"groupultra/telegram-search:.cursor/rules/db.mdc","line":22,"type":"shell-command","value":"pnpm run db:generate","sourceText":"pnpm run db:generate"}
 {"id":"1ae731c3c5ce","file":"livestorejs/livestore:.cursor/rules/mcp.mdc","line":8,"type":"file-path","value":"duplicates/overlaps","sourceText":"repo (unless asked differently) for GitHub repo management (e.g. issues, PRs...)\nDon't create new issue labels unless asked.\nBefore creating new issues, search existing issues for potential duplicates/overlaps and clarify if needed.\nWhen creating an issue, print a clickable link."}
 {"id":"1a6f6c125798","file":"livestorejs/livestore:.cursor/rules/mcp.mdc","line":8,"type":"file-path","value":"livestorejs/livestore","sourceText":"livestorejs/livestore"}
 {"id":"b68d9f42b328","file":"DataDog/stratus-red-team:AGENTS.md","line":12,"type":"shell-command","value":"cd v2/","sourceText":"cd v2/"}
+{"id":"1e3a2e552e65","file":"DataDog/stratus-red-team:AGENTS.md","line":13,"type":"shell-command","value":"go run cmd/stratus/*.go COMMAND","sourceText":"go run cmd/stratus/*.go COMMAND"}
+{"id":"5f12a9d73542","file":"DataDog/stratus-red-team:AGENTS.md","line":13,"type":"shell-command","value":"go run cmd/stratus/*.go detonate aws.persistence.admin-iam-user","sourceText":"go run cmd/stratus/*.go detonate aws.persistence.admin-iam-user"}
+{"id":"92d22681d955","file":"DataDog/stratus-red-team:AGENTS.md","line":13,"type":"shell-command","value":"go run cmd/stratus/*.go list","sourceText":"go run cmd/stratus/*.go list"}
 {"id":"d39d680e8b71","file":"DataDog/stratus-red-team:AGENTS.md","line":15,"type":"shell-command","value":"make test","sourceText":"make test"}
 {"id":"80d0344f402c","file":"DataDog/stratus-red-team:AGENTS.md","line":17,"type":"shell-command","value":"make docs","sourceText":"make docs"}
 {"id":"c9e9ffd1ea5a","file":"DataDog/stratus-red-team:AGENTS.md","line":21,"type":"directory","value":"docs/attack-techniques","sourceText":"docs/attack-techniques/"}
 {"id":"adfb802df453","file":"fsprojects/Paket:CLAUDE.md","line":1,"type":"file-path","value":"CLAUDE.md","sourceText":"CLAUDE.md"}
 {"id":"4b17a286f37d","file":"fsprojects/Paket:CLAUDE.md","line":3,"type":"file-path","value":"claude.ai/code","sourceText":"This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository."}
+{"id":"3961dd353610","file":"fsprojects/Paket:CLAUDE.md","line":7,"type":"file-path","value":"paket.lock","sourceText":"paket.lock"}
 {"id":"d504442b3798","file":"fsprojects/Paket:CLAUDE.md","line":13,"type":"shell-command","value":"build.cmd","sourceText":"build.cmd                    # Windows"}
 {"id":"7a8b2107b15f","file":"fsprojects/Paket:CLAUDE.md","line":14,"type":"shell-command","value":"./build.sh","sourceText":"./build.sh                   # Linux/Mac"}
 {"id":"8410fa76d3e7","file":"fsprojects/Paket:CLAUDE.md","line":17,"type":"shell-command","value":"build.cmd Build","sourceText":"build.cmd Build              # Build only"}
@@ -158,24 +181,30 @@
 {"id":"475d9a59b53b","file":"fsprojects/Paket:CLAUDE.md","line":39,"type":"shell-command","value":"dotnet test integrationtests/Paket.IntegrationTests/Paket.IntegrationTests.fsproj","sourceText":"dotnet test integrationtests/Paket.IntegrationTests/Paket.IntegrationTests.fsproj"}
 {"id":"c2f5d268f9aa","file":"fsprojects/Paket:CLAUDE.md","line":39,"type":"file-path","value":"integrationtests/Paket.IntegrationTests/Paket.IntegrationTests.fsproj","sourceText":"dotnet test integrationtests/Paket.IntegrationTests/Paket.IntegrationTests.fsproj"}
 {"id":"65e06883a3ec","file":"fsprojects/Paket:CLAUDE.md","line":40,"type":"shell-command","value":"dotnet test integrationtests/Paket.IntegrationTests/Paket.IntegrationTests.fsproj --filter \"TestCategory=scriptgen\"","sourceText":"dotnet test integrationtests/Paket.IntegrationTests/Paket.IntegrationTests.fsproj --filter \"TestCategory=scriptgen\""}
+{"id":"c6a99ad4baf1","file":"fsprojects/Paket:CLAUDE.md","line":43,"type":"directory","value":"before","sourceText":"before/"}
 {"id":"685a6f429859","file":"fsprojects/Paket:CLAUDE.md","line":43,"type":"directory","value":"integrationtests/scenarios","sourceText":"integrationtests/scenarios/"}
 {"id":"199bc675719d","file":"fsprojects/Paket:CLAUDE.md","line":49,"type":"directory","value":"src/Paket.Core","sourceText":"src/Paket.Core/"}
 {"id":"e695e1e0ad5d","file":"fsprojects/Paket:CLAUDE.md","line":50,"type":"directory","value":"src/Paket","sourceText":"src/Paket/"}
 {"id":"8a670570638f","file":"fsprojects/Paket:CLAUDE.md","line":51,"type":"directory","value":"src/Paket.Bootstrapper","sourceText":"src/Paket.Bootstrapper/"}
 {"id":"68ee14acc98d","file":"fsprojects/Paket:CLAUDE.md","line":52,"type":"directory","value":"src/FSharp.DependencyManager.Paket","sourceText":"src/FSharp.DependencyManager.Paket/"}
+{"id":"a85e5f3c34f6","file":"fsprojects/Paket:CLAUDE.md","line":56,"type":"file-path","value":"Paket.Core.fsproj","sourceText":"Paket.Core.fsproj"}
 {"id":"fc895c13424a","file":"fsprojects/Paket:CLAUDE.md","line":60,"type":"file-path","value":"V2/V3","sourceText":"- NuGet protocol (V2/V3), Git handling, package resolution algorithm, dependency parsing"}
 {"id":"5860a99ff7bb","file":"fsprojects/Paket:CLAUDE.md","line":61,"type":"file-path","value":".fsproj/.csproj","sourceText":"- File format parsers/writers for paket.dependencies, paket.lock, paket.references, .fsproj/.csproj"}
 {"id":"87fac04e3be3","file":"fsprojects/Paket:CLAUDE.md","line":61,"type":"file-path","value":"parsers/writers","sourceText":"- File format parsers/writers for paket.dependencies, paket.lock, paket.references, .fsproj/.csproj"}
 {"id":"233945a07b01","file":"fsprojects/Paket:CLAUDE.md","line":63,"type":"shell-command","value":"paket why","sourceText":"paket why"}
 {"id":"9b6655b8bf40","file":"fsprojects/Paket:CLAUDE.md","line":64,"type":"file-path","value":"Add/remove","sourceText":"- Add/remove packages, NuGet conversion"}
 {"id":"11dcc2d6e36c","file":"fsprojects/Paket:CLAUDE.md","line":65,"type":"shell-command","value":"paket pack","sourceText":"paket pack"}
+{"id":"07f98ed7c1f1","file":"fsprojects/Paket:CLAUDE.md","line":79,"type":"file-path","value":"PublicAPI.fs","sourceText":"PublicAPI.fs"}
 {"id":"b872aa61d6e4","file":"fsprojects/Paket:CLAUDE.md","line":83,"type":"file-path","value":"src/Paket/Commands.fs","sourceText":"src/Paket/Commands.fs"}
 {"id":"aa1b6eea1fb3","file":"fsprojects/Paket:CLAUDE.md","line":94,"type":"env-var","value":"NETSTANDARD1_5","sourceText":"NETSTANDARD1_5"}
 {"id":"55d9ec60e0d4","file":"fsprojects/Paket:CLAUDE.md","line":94,"type":"env-var","value":"NETSTANDARD1_6","sourceText":"NETSTANDARD1_6"}
 {"id":"1e3b377a72a1","file":"fsprojects/Paket:CLAUDE.md","line":95,"type":"env-var","value":"NO_BOOTSTRAPPER","sourceText":"NO_BOOTSTRAPPER"}
 {"id":"564d090ac2a5","file":"fsprojects/Paket:CLAUDE.md","line":96,"type":"env-var","value":"USE_WEB_CLIENT_FOR_UPLOAD","sourceText":"USE_WEB_CLIENT_FOR_UPLOAD"}
+{"id":"33c43e9abb33","file":"fsprojects/Paket:CLAUDE.md","line":102,"type":"directory","value":"temp","sourceText":"temp/"}
 {"id":"27ec8da9ec70","file":"fsprojects/Paket:CLAUDE.md","line":107,"type":"directory","value":"bin/merged","sourceText":"bin/merged/"}
+{"id":"814e04fef7e8","file":"fsprojects/Paket:CLAUDE.md","line":107,"type":"file-path","value":"RELEASE_NOTES.md","sourceText":"RELEASE_NOTES.md"}
 {"id":"7a15986ef00a","file":"six2dez/burp-ai-agent:CLAUDE.md","line":12,"type":"file-path","value":"ADR-1/2/3","sourceText":": Kotlin (JVM 21), Gradle Kotlin DSL, Burp Montoya API — fixed by ADR-1/2/3."}
+{"id":"2aab62c1b097","file":"six2dez/burp-ai-agent:CLAUDE.md","line":12,"type":"runtime-version","value":"java@21","sourceText":": Kotlin (JVM 21), Gradle Kotlin DSL, Burp Montoya API — fixed by ADR-1/2/3."}
 {"id":"9e51904b825d","file":"six2dez/burp-ai-agent:CLAUDE.md","line":15,"type":"shell-command","value":"./gradlew shadowJar","sourceText":"./gradlew shadowJar"}
 {"id":"8f5723ea9dce","file":"six2dez/burp-ai-agent:CLAUDE.md","line":19,"type":"file-path","value":"AGENTS.md","sourceText":": English only (AGENTS.md non-negotiable)."}
 {"id":"54229494ba2b","file":"six2dez/burp-ai-agent:CLAUDE.md","line":43,"type":"directory","value":".agents/skills","sourceText":".agents/skills/"}
@@ -183,14 +212,15 @@
 {"id":"13bb21686554","file":"six2dez/burp-ai-agent:CLAUDE.md","line":43,"type":"directory","value":".codex/skills","sourceText":".codex/skills/"}
 {"id":"42f04909d94a","file":"six2dez/burp-ai-agent:CLAUDE.md","line":43,"type":"directory","value":".cursor/skills","sourceText":".cursor/skills/"}
 {"id":"97557b24a317","file":"six2dez/burp-ai-agent:CLAUDE.md","line":43,"type":"directory","value":".github/skills","sourceText":".github/skills/"}
-{"id":"8d2662a14fca","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":6,"type":"shell-command","value":"root","sourceText":"root"}
-{"id":"e8fe21ea6c5d","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":7,"type":"shell-command","value":"├─ packages","sourceText":"├─ packages"}
-{"id":"1a9c6d3c2e46","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":8,"type":"shell-command","value":"│  ├─ docusaurus-plugin-openapi-docs","sourceText":"│  ├─ docusaurus-plugin-openapi-docs   # generates MDX from OpenAPI specs"}
-{"id":"61a7dd46fb6e","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":9,"type":"shell-command","value":"│  └─ docusaurus-theme-openapi-docs","sourceText":"│  └─ docusaurus-theme-openapi-docs    # theme components for API docs"}
-{"id":"b4b94c89ddb8","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":10,"type":"shell-command","value":"├─ demo","sourceText":"├─ demo                                # example site using the plugin and theme"}
-{"id":"b6a6016b7228","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":11,"type":"shell-command","value":"└─ scripts","sourceText":"└─ scripts                             # release and helper scripts"}
+{"id":"bdb83279fe01","file":"six2dez/burp-ai-agent:CLAUDE.md","line":43,"type":"file-path","value":"SKILL.md","sourceText":"SKILL.md"}
+{"id":"2b3c2e278e07","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":3,"type":"directory","value":"demo","sourceText":"demo"}
+{"id":"b4d3fa417f31","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":7,"type":"directory","value":"packages","sourceText":"├─ packages"}
+{"id":"af585f972cd3","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":8,"type":"directory","value":"packages/docusaurus-plugin-openapi-docs","sourceText":"│  ├─ docusaurus-plugin-openapi-docs   # generates MDX from OpenAPI specs"}
+{"id":"86ca5d5413c1","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":9,"type":"directory","value":"packages/docusaurus-theme-openapi-docs","sourceText":"│  └─ docusaurus-theme-openapi-docs    # theme components for API docs"}
+{"id":"de3a8301b7ad","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":11,"type":"directory","value":"scripts","sourceText":"└─ scripts                             # release and helper scripts"}
 {"id":"f58b12048b8a","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":17,"type":"shell-command","value":"OpenAPI spec ──▶ plugin ──▶ generated MDX ──▶ docs plugin ──▶ theme ──▶ website","sourceText":"OpenAPI spec ──▶ plugin ──▶ generated MDX ──▶ docs plugin ──▶ theme ──▶ website"}
 {"id":"eae6fd7e2f9c","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":22,"type":"file-path","value":"README.md","sourceText":"README.md"}
+{"id":"eb46ac732868","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":25,"type":"shell-command","value":"git clone https://github.com/<your account>/docusaurus-openapi-docs.git","sourceText":"git clone https://github.com/<your account>/docusaurus-openapi-docs.git"}
 {"id":"da067e7cc6d0","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":26,"type":"shell-command","value":"cd docusaurus-openapi-docs","sourceText":"cd docusaurus-openapi-docs"}
 {"id":"71ead9c0ba5b","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":27,"type":"shell-command","value":"yarn","sourceText":"yarn"}
 {"id":"96e2a5c819b7","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":27,"type":"package-manager","value":"yarn","sourceText":"yarn"}
@@ -199,13 +229,17 @@
 {"id":"82298147d45f","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":34,"type":"file-path","value":"CONTRIBUTING.md","sourceText":"CONTRIBUTING.md"}
 {"id":"b7aad0f1bfba","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":41,"type":"shell-command","value":"yarn lint","sourceText":"yarn lint"}
 {"id":"d9d73c9a219c","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":42,"type":"shell-command","value":"yarn test","sourceText":"yarn test"}
+{"id":"c476c25120f3","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":74,"type":"shell-command","value":"yarn release:version <bump>","sourceText":"yarn release:version <bump>"}
+{"id":"c254ceb970eb","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":77,"type":"file-path","value":"lerna.json","sourceText":"lerna.json"}
 {"id":"816626be9bf6","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":82,"type":"shell-command","value":"yarn release:changelog","sourceText":"yarn release:changelog"}
+{"id":"04a403ac6dc7","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":85,"type":"file-path","value":"CHANGELOG.md","sourceText":"CHANGELOG.md"}
 {"id":"bd9282029c14","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":151,"type":"file-path","value":"packages/docusaurus-plugin-openapi-docs/README.md","sourceText":"packages/docusaurus-plugin-openapi-docs/README.md"}
 {"id":"4e683e74e66a","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":152,"type":"file-path","value":"demo/docs/intro.mdx","sourceText":"demo/docs/intro.mdx"}
 {"id":"cee75f0bb095","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":157,"type":"shell-command","value":"git add .","sourceText":"git add ."}
 {"id":"13e474a693da","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":158,"type":"shell-command","value":"git commit -m \"Prepare release vX.Y.Z\"","sourceText":"git commit -m \"Prepare release vX.Y.Z\""}
 {"id":"609d575bb10d","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":161,"type":"shell-command","value":"(release) vX.Y.Z","sourceText":"(release) vX.Y.Z"}
-{"id":"8f159b901e0b","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":186,"type":"package-manager","value":"npm","sourceText":"npm install docusaurus-plugin-openapi-docs@beta"}
+{"id":"5b29a89736bb","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":165,"type":"file-path","value":"release.yaml","sourceText":"release.yaml"}
+{"id":"520bea4a3881","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":181,"type":"file-path","value":"release-beta.yaml","sourceText":"release-beta.yaml"}
 {"id":"6ca7d5af7c05","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":186,"type":"shell-command","value":"npm install docusaurus-plugin-openapi-docs@beta","sourceText":"npm install docusaurus-plugin-openapi-docs@beta"}
 {"id":"c33fae03da71","file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":195,"type":"env-var","value":"NPM_AUTH_TOKEN","sourceText":"NPM_AUTH_TOKEN"}
 {"id":"a0e4d87200a7","file":"Roznoshchik/Lurnby:CLAUDE.md","line":10,"type":"file-path","value":"Dockerfile","sourceText":"Deployment: Heroku (via git push using Dockerfile)"}
@@ -239,6 +273,8 @@
 {"id":"421fb9c67e72","file":"Roznoshchik/Lurnby:CLAUDE.md","line":65,"type":"shell-command","value":"pre-commit run --all-files","sourceText":"pre-commit run --all-files  # Run manually"}
 {"id":"71d0e06dd092","file":"Roznoshchik/Lurnby:CLAUDE.md","line":66,"type":"shell-command","value":"pre-commit install","sourceText":"pre-commit install          # Install hooks"}
 {"id":"e0eec60b7a3c","file":"Roznoshchik/Lurnby:CLAUDE.md","line":70,"type":"file-path","value":"JavaScript/JSX","sourceText":"Format: Black (Python), Biome (JavaScript/JSX)"}
+{"id":"77795953bca4","file":"Roznoshchik/Lurnby:CLAUDE.md","line":88,"type":"file-path","value":"learnbetter.py","sourceText":"learnbetter.py"}
+{"id":"9dc7e84597f9","file":"Roznoshchik/Lurnby:CLAUDE.md","line":89,"type":"file-path","value":"config.py","sourceText":"config.py"}
 {"id":"91bc35ca02e2","file":"Roznoshchik/Lurnby:CLAUDE.md","line":90,"type":"file-path","value":"app/__init__.py","sourceText":"app/__init__.py"}
 {"id":"57b313268dd0","file":"Roznoshchik/Lurnby:CLAUDE.md","line":91,"type":"directory","value":"app/models","sourceText":"app/models/"}
 {"id":"3e98f2b30b83","file":"Roznoshchik/Lurnby:CLAUDE.md","line":92,"type":"file-path","value":"app/cli.py","sourceText":"app/cli.py"}
@@ -262,12 +298,15 @@
 {"id":"1a020000be97","file":"Roznoshchik/Lurnby:CLAUDE.md","line":125,"type":"file-path","value":"app/helpers/export_helpers.py","sourceText":"app/helpers/export_helpers.py"}
 {"id":"c2039ed3d779","file":"Roznoshchik/Lurnby:CLAUDE.md","line":138,"type":"file-path","value":"Article/Highlight","sourceText":"Article/Highlight"}
 {"id":"4b85b03b461f","file":"Roznoshchik/Lurnby:CLAUDE.md","line":154,"type":"directory","value":"app/static","sourceText":"app/static/"}
+{"id":"f759532e4724","file":"Roznoshchik/Lurnby:CLAUDE.md","line":159,"type":"directory","value":"dist","sourceText":"dist/"}
+{"id":"4743f55798a5","file":"Roznoshchik/Lurnby:CLAUDE.md","line":164,"type":"directory","value":"client","sourceText":"client/"}
 {"id":"64ae506eb50e","file":"Roznoshchik/Lurnby:CLAUDE.md","line":165,"type":"directory","value":"client/static","sourceText":"client/static/"}
 {"id":"a189e6440f0c","file":"Roznoshchik/Lurnby:CLAUDE.md","line":166,"type":"directory","value":"app/static/dist","sourceText":"app/static/dist/"}
 {"id":"cc8238ef953a","file":"Roznoshchik/Lurnby:CLAUDE.md","line":166,"type":"file-path","value":"client/vite.config.js","sourceText":"client/vite.config.js"}
 {"id":"eea7691430e9","file":"Roznoshchik/Lurnby:CLAUDE.md","line":167,"type":"file-path","value":"client/package.json","sourceText":"client/package.json"}
 {"id":"15db1007f0fd","file":"Roznoshchik/Lurnby:CLAUDE.md","line":168,"type":"file-path","value":"app/assets_blueprint.py","sourceText":"app/assets_blueprint.py"}
 {"id":"53c55c202612","file":"Roznoshchik/Lurnby:CLAUDE.md","line":170,"type":"directory","value":"app/static/dist/bundled","sourceText":"app/static/dist/bundled/"}
+{"id":"e2d5a0aa5a0e","file":"Roznoshchik/Lurnby:CLAUDE.md","line":181,"type":"directory","value":"extensions","sourceText":"extensions/"}
 {"id":"d080c0b30e8b","file":"Roznoshchik/Lurnby:CLAUDE.md","line":191,"type":"file-path","value":"app/api/auth_routes.py","sourceText":"app/api/auth_routes.py"}
 {"id":"4589a35a3690","file":"Roznoshchik/Lurnby:CLAUDE.md","line":192,"type":"file-path","value":"app/api/auth.py","sourceText":"app/api/auth.py"}
 {"id":"25cdec43b378","file":"Roznoshchik/Lurnby:CLAUDE.md","line":193,"type":"file-path","value":"app/api/tokens.py","sourceText":"app/api/tokens.py"}
@@ -275,6 +314,7 @@
 {"id":"cbbd9ef85ac9","file":"Roznoshchik/Lurnby:CLAUDE.md","line":200,"type":"file-path","value":"client/SERVICES.md","sourceText":"client/SERVICES.md"}
 {"id":"c301edc8b4f6","file":"Roznoshchik/Lurnby:CLAUDE.md","line":202,"type":"file-path","value":"client/css/globals.css","sourceText":"client/css/globals.css"}
 {"id":"98c11fbb0d02","file":"Roznoshchik/Lurnby:CLAUDE.md","line":210,"type":"shell-command","value":"git push heroku main","sourceText":"git push heroku main"}
+{"id":"03584f4d07b7","file":"Roznoshchik/Lurnby:CLAUDE.md","line":218,"type":"env-var","value":"FLASK_DEBUG","sourceText":"FLASK_DEBUG=0"}
 {"id":"5374e374fc6f","file":"Shlomob/ocmonitor-share:claude.md","line":1,"type":"file-path","value":"CLAUDE.md","sourceText":"CLAUDE.md"}
 {"id":"a1f07e337b85","file":"Shlomob/ocmonitor-share:claude.md","line":16,"type":"shell-command","value":"cd ocmonitor","sourceText":"cd ocmonitor"}
 {"id":"5f50370ecfb6","file":"Shlomob/ocmonitor-share:claude.md","line":17,"type":"shell-command","value":"python3 -m pip install -r requirements.txt","sourceText":"python3 -m pip install -r requirements.txt"}
@@ -283,40 +323,56 @@
 {"id":"95b374b784c4","file":"Shlomob/ocmonitor-share:claude.md","line":21,"type":"shell-command","value":"./install.sh","sourceText":"./install.sh"}
 {"id":"19624896be92","file":"Shlomob/ocmonitor-share:claude.md","line":24,"type":"shell-command","value":"ocmonitor --help","sourceText":"ocmonitor --help"}
 {"id":"9add7a7255ca","file":"Shlomob/ocmonitor-share:claude.md","line":30,"type":"shell-command","value":"python3 test_basic.py","sourceText":"python3 test_basic.py        # Basic functionality tests"}
+{"id":"f9f4e11211f1","file":"Shlomob/ocmonitor-share:claude.md","line":30,"type":"file-path","value":"test_basic.py","sourceText":"python3 test_basic.py        # Basic functionality tests"}
 {"id":"ea8fcb51e562","file":"Shlomob/ocmonitor-share:claude.md","line":31,"type":"shell-command","value":"python3 test_simple.py","sourceText":"python3 test_simple.py       # Simple import tests"}
+{"id":"6954bc328b24","file":"Shlomob/ocmonitor-share:claude.md","line":31,"type":"file-path","value":"test_simple.py","sourceText":"python3 test_simple.py       # Simple import tests"}
 {"id":"f16b15338589","file":"Shlomob/ocmonitor-share:claude.md","line":32,"type":"shell-command","value":"python3 test_zero_token_filter.py","sourceText":"python3 test_zero_token_filter.py  # Token filtering tests"}
+{"id":"7825c4fede03","file":"Shlomob/ocmonitor-share:claude.md","line":32,"type":"file-path","value":"test_zero_token_filter.py","sourceText":"python3 test_zero_token_filter.py  # Token filtering tests"}
 {"id":"eacc46ac80cc","file":"Shlomob/ocmonitor-share:claude.md","line":35,"type":"shell-command","value":"pytest tests/","sourceText":"pytest tests/"}
+{"id":"368f202fca23","file":"Shlomob/ocmonitor-share:claude.md","line":35,"type":"directory","value":"tests","sourceText":"pytest tests/"}
+{"id":"5748fda18bf1","file":"Shlomob/ocmonitor-share:claude.md","line":41,"type":"file-path","value":"generate_mock_data.py","sourceText":"python3 generate_mock_data.py"}
 {"id":"56d569ee5796","file":"Shlomob/ocmonitor-share:claude.md","line":41,"type":"shell-command","value":"python3 generate_mock_data.py","sourceText":"python3 generate_mock_data.py"}
 {"id":"f275a9e84053","file":"Shlomob/ocmonitor-share:claude.md","line":42,"type":"shell-command","value":"ocmonitor sessions test_sessions/","sourceText":"ocmonitor sessions test_sessions/"}
+{"id":"51e85ccf6ac3","file":"Shlomob/ocmonitor-share:claude.md","line":42,"type":"directory","value":"test_sessions","sourceText":"ocmonitor sessions test_sessions/"}
 {"id":"3ab0c421e0fb","file":"Shlomob/ocmonitor-share:claude.md","line":45,"type":"shell-command","value":"ocmonitor config show","sourceText":"ocmonitor config show"}
 {"id":"86631935ae2a","file":"Shlomob/ocmonitor-share:claude.md","line":48,"type":"shell-command","value":"python3 -m ocmonitor.cli --help","sourceText":"python3 -m ocmonitor.cli --help"}
-{"id":"2738e392b7c8","file":"Shlomob/ocmonitor-share:claude.md","line":55,"type":"shell-command","value":"ocmonitor/ocmonitor/","sourceText":"ocmonitor/ocmonitor/           # Main package (note nested structure)"}
-{"id":"e9ed0f7bb459","file":"Shlomob/ocmonitor-share:claude.md","line":56,"type":"shell-command","value":"├── cli.py","sourceText":"├── cli.py                     # Click-based CLI interface, all commands"}
-{"id":"d9e01fd6c983","file":"Shlomob/ocmonitor-share:claude.md","line":57,"type":"shell-command","value":"├── config.py","sourceText":"├── config.py                  # Configuration management, TOML parsing"}
-{"id":"2f7c864b0c3e","file":"Shlomob/ocmonitor-share:claude.md","line":58,"type":"shell-command","value":"├── models/","sourceText":"├── models/                    # Pydantic data models"}
-{"id":"c1bc8be857b3","file":"Shlomob/ocmonitor-share:claude.md","line":59,"type":"shell-command","value":"│   ├── session.py","sourceText":"│   ├── session.py            # TokenUsage, TimeData, InteractionFile, SessionData"}
-{"id":"96f6053ab075","file":"Shlomob/ocmonitor-share:claude.md","line":60,"type":"shell-command","value":"│   └── analytics.py","sourceText":"│   └── analytics.py          # DailyUsage, WeeklyUsage, MonthlyUsage, ModelUsageStats"}
-{"id":"da849d3b3f2f","file":"Shlomob/ocmonitor-share:claude.md","line":61,"type":"shell-command","value":"├── services/","sourceText":"├── services/                  # Business logic layer"}
-{"id":"3e5921e4cdb4","file":"Shlomob/ocmonitor-share:claude.md","line":62,"type":"shell-command","value":"│   ├── session_analyzer.py","sourceText":"│   ├── session_analyzer.py   # Core session analysis and summary generation"}
-{"id":"8032c3bfc313","file":"Shlomob/ocmonitor-share:claude.md","line":63,"type":"shell-command","value":"│   ├── report_generator.py","sourceText":"│   ├── report_generator.py   # Rich UI report generation for all report types"}
-{"id":"64a248ed9693","file":"Shlomob/ocmonitor-share:claude.md","line":64,"type":"shell-command","value":"│   ├── export_service.py","sourceText":"│   ├── export_service.py     # CSV/JSON export functionality"}
-{"id":"316c35928bd0","file":"Shlomob/ocmonitor-share:claude.md","line":65,"type":"shell-command","value":"│   └── live_monitor.py","sourceText":"│   └── live_monitor.py       # Real-time dashboard with auto-refresh"}
-{"id":"b37b87822fb9","file":"Shlomob/ocmonitor-share:claude.md","line":66,"type":"shell-command","value":"├── ui/","sourceText":"├── ui/                        # Rich UI components"}
-{"id":"8955ce59f4b3","file":"Shlomob/ocmonitor-share:claude.md","line":67,"type":"shell-command","value":"│   └── table_builder.py","sourceText":"│   └── table_builder.py      # Table formatting with progress bars"}
-{"id":"bb1416467c37","file":"Shlomob/ocmonitor-share:claude.md","line":68,"type":"shell-command","value":"└── utils/","sourceText":"└── utils/                     # Utility functions"}
-{"id":"d3430a361edf","file":"Shlomob/ocmonitor-share:claude.md","line":69,"type":"shell-command","value":"├── file_utils.py","sourceText":"├── file_utils.py         # FileProcessor: loads OpenCode JSON session files"}
-{"id":"8b6c47cfead8","file":"Shlomob/ocmonitor-share:claude.md","line":70,"type":"shell-command","value":"├── time_utils.py","sourceText":"├── time_utils.py         # Time formatting and calculations"}
-{"id":"4fef05303225","file":"Shlomob/ocmonitor-share:claude.md","line":71,"type":"shell-command","value":"├── formatting.py","sourceText":"├── formatting.py         # Number/cost formatting utilities"}
-{"id":"c6adc0dd864a","file":"Shlomob/ocmonitor-share:claude.md","line":72,"type":"shell-command","value":"└── error_handling.py","sourceText":"└── error_handling.py     # User-friendly error messages"}
-{"id":"996748daafce","file":"Shlomob/ocmonitor-share:claude.md","line":74,"type":"shell-command","value":"config.toml","sourceText":"config.toml                    # User configuration (UI, paths, export settings)"}
-{"id":"e39f9b398f71","file":"Shlomob/ocmonitor-share:claude.md","line":75,"type":"shell-command","value":"models.json","sourceText":"models.json                    # AI model pricing data (per 1M tokens)"}
+{"id":"f5666d416fe5","file":"Shlomob/ocmonitor-share:claude.md","line":55,"type":"directory","value":"ocmonitor/ocmonitor","sourceText":"ocmonitor/ocmonitor/           # Main package (note nested structure)"}
+{"id":"933c8a184e37","file":"Shlomob/ocmonitor-share:claude.md","line":56,"type":"file-path","value":"ocmonitor/ocmonitor/cli.py","sourceText":"├── cli.py                     # Click-based CLI interface, all commands"}
+{"id":"e7d5238bf4a3","file":"Shlomob/ocmonitor-share:claude.md","line":57,"type":"file-path","value":"ocmonitor/ocmonitor/config.py","sourceText":"├── config.py                  # Configuration management, TOML parsing"}
+{"id":"f76f34004d4e","file":"Shlomob/ocmonitor-share:claude.md","line":58,"type":"directory","value":"ocmonitor/ocmonitor/models","sourceText":"├── models/                    # Pydantic data models"}
+{"id":"d9b5e5859846","file":"Shlomob/ocmonitor-share:claude.md","line":59,"type":"file-path","value":"ocmonitor/ocmonitor/models/session.py","sourceText":"│   ├── session.py            # TokenUsage, TimeData, InteractionFile, SessionData"}
+{"id":"0a04c9417689","file":"Shlomob/ocmonitor-share:claude.md","line":60,"type":"file-path","value":"ocmonitor/ocmonitor/models/analytics.py","sourceText":"│   └── analytics.py          # DailyUsage, WeeklyUsage, MonthlyUsage, ModelUsageStats"}
+{"id":"ae5b5ca898d1","file":"Shlomob/ocmonitor-share:claude.md","line":61,"type":"directory","value":"ocmonitor/ocmonitor/services","sourceText":"├── services/                  # Business logic layer"}
+{"id":"0ea3d83572ac","file":"Shlomob/ocmonitor-share:claude.md","line":62,"type":"file-path","value":"ocmonitor/ocmonitor/services/session_analyzer.py","sourceText":"│   ├── session_analyzer.py   # Core session analysis and summary generation"}
+{"id":"9da1749fdc29","file":"Shlomob/ocmonitor-share:claude.md","line":63,"type":"file-path","value":"ocmonitor/ocmonitor/services/report_generator.py","sourceText":"│   ├── report_generator.py   # Rich UI report generation for all report types"}
+{"id":"fcd6cd3685bb","file":"Shlomob/ocmonitor-share:claude.md","line":64,"type":"file-path","value":"ocmonitor/ocmonitor/services/export_service.py","sourceText":"│   ├── export_service.py     # CSV/JSON export functionality"}
+{"id":"57c56115bf70","file":"Shlomob/ocmonitor-share:claude.md","line":65,"type":"file-path","value":"ocmonitor/ocmonitor/services/live_monitor.py","sourceText":"│   └── live_monitor.py       # Real-time dashboard with auto-refresh"}
+{"id":"73d98dc01348","file":"Shlomob/ocmonitor-share:claude.md","line":66,"type":"directory","value":"ocmonitor/ocmonitor/ui","sourceText":"├── ui/                        # Rich UI components"}
+{"id":"81db1108b1e4","file":"Shlomob/ocmonitor-share:claude.md","line":67,"type":"file-path","value":"ocmonitor/ocmonitor/ui/table_builder.py","sourceText":"│   └── table_builder.py      # Table formatting with progress bars"}
+{"id":"11bf2068ee5d","file":"Shlomob/ocmonitor-share:claude.md","line":68,"type":"directory","value":"ocmonitor/ocmonitor/utils","sourceText":"└── utils/                     # Utility functions"}
+{"id":"6f1b8d9f1fe1","file":"Shlomob/ocmonitor-share:claude.md","line":69,"type":"file-path","value":"ocmonitor/ocmonitor/utils/file_utils.py","sourceText":"├── file_utils.py         # FileProcessor: loads OpenCode JSON session files"}
+{"id":"9ca1aaafdd93","file":"Shlomob/ocmonitor-share:claude.md","line":70,"type":"file-path","value":"ocmonitor/ocmonitor/utils/time_utils.py","sourceText":"├── time_utils.py         # Time formatting and calculations"}
+{"id":"0db3282f0f17","file":"Shlomob/ocmonitor-share:claude.md","line":71,"type":"file-path","value":"ocmonitor/ocmonitor/utils/formatting.py","sourceText":"├── formatting.py         # Number/cost formatting utilities"}
+{"id":"d5bdb02fdaed","file":"Shlomob/ocmonitor-share:claude.md","line":72,"type":"file-path","value":"ocmonitor/ocmonitor/utils/error_handling.py","sourceText":"└── error_handling.py     # User-friendly error messages"}
+{"id":"07d3b0593912","file":"Shlomob/ocmonitor-share:claude.md","line":74,"type":"file-path","value":"config.toml","sourceText":"config.toml                    # User configuration (UI, paths, export settings)"}
+{"id":"5b523fbf41c5","file":"Shlomob/ocmonitor-share:claude.md","line":75,"type":"file-path","value":"models.json","sourceText":"models.json                    # AI model pricing data (per 1M tokens)"}
 {"id":"1f58726e3521","file":"Shlomob/ocmonitor-share:claude.md","line":83,"type":"file-path","value":"input/output/cache_read/cache_write","sourceText":"Extracts: provider_id, model_id, tokens (input/output/cache_read/cache_write), project_path, timestamps"}
 {"id":"0b20b8097ead","file":"Shlomob/ocmonitor-share:claude.md","line":88,"type":"file-path","value":"day/week/month","sourceText":"Groups sessions by day/week/month or by model/project"}
 {"id":"550d491cb654","file":"Shlomob/ocmonitor-share:claude.md","line":88,"type":"file-path","value":"model/project","sourceText":"Groups sessions by day/week/month or by model/project"}
 {"id":"c7f633425d92","file":"Shlomob/ocmonitor-share:claude.md","line":97,"type":"file-path","value":"CSV/JSON","sourceText":"Converts reports to CSV/JSON with metadata"}
 {"id":"b181c52b8371","file":"Shlomob/ocmonitor-share:claude.md","line":109,"type":"file-path","value":"provider/model-id","sourceText":"provider/model-id"}
 {"id":"2fe18168d513","file":"Shlomob/ocmonitor-share:claude.md","line":111,"type":"file-path","value":"provider/model_id","sourceText":"provider/model_id"}
+{"id":"894164e412ae","file":"Shlomob/ocmonitor-share:claude.md","line":112,"type":"file-path","value":"session_analyzer.py","sourceText":"session_analyzer.py"}
+{"id":"7ef893651c6b","file":"Shlomob/ocmonitor-share:claude.md","line":114,"type":"file-path","value":"cli.py","sourceText":"cli.py"}
+{"id":"a2f98b2b6a63","file":"Shlomob/ocmonitor-share:claude.md","line":115,"type":"shell-command","value":"ocmonitor session <path>","sourceText":"ocmonitor session <path>"}
+{"id":"86c9209cb035","file":"Shlomob/ocmonitor-share:claude.md","line":116,"type":"shell-command","value":"ocmonitor sessions <path> [--limit N]","sourceText":"ocmonitor sessions <path> [--limit N]"}
+{"id":"794c6e4deb7b","file":"Shlomob/ocmonitor-share:claude.md","line":117,"type":"shell-command","value":"ocmonitor live <path> [--interval N]","sourceText":"ocmonitor live <path> [--interval N]"}
 {"id":"663a332bd32f","file":"Shlomob/ocmonitor-share:claude.md","line":118,"type":"file-path","value":"daily/weekly/monthly","sourceText":"ocmonitor daily/weekly/monthly <path>"}
+{"id":"da9f2d2c6cfd","file":"Shlomob/ocmonitor-share:claude.md","line":118,"type":"shell-command","value":"ocmonitor daily/weekly/monthly <path>","sourceText":"ocmonitor daily/weekly/monthly <path>"}
+{"id":"1fa11571b19f","file":"Shlomob/ocmonitor-share:claude.md","line":119,"type":"shell-command","value":"ocmonitor weekly <path> [--start-day <day>]","sourceText":"ocmonitor weekly <path> [--start-day <day>]"}
+{"id":"4e15ad590de5","file":"Shlomob/ocmonitor-share:claude.md","line":120,"type":"shell-command","value":"ocmonitor models <path>","sourceText":"ocmonitor models <path>"}
+{"id":"b290c36debb5","file":"Shlomob/ocmonitor-share:claude.md","line":121,"type":"shell-command","value":"ocmonitor projects <path>","sourceText":"ocmonitor projects <path>"}
+{"id":"184f515955b3","file":"Shlomob/ocmonitor-share:claude.md","line":122,"type":"shell-command","value":"ocmonitor export <report_type> <path> [--format csv|json]","sourceText":"ocmonitor export <report_type> <path> [--format csv|json]"}
 {"id":"e3bce04f201e","file":"Shlomob/ocmonitor-share:claude.md","line":129,"type":"file-path","value":"ocmonitor/config.toml","sourceText":"ocmonitor/config.toml"}
 {"id":"97940fa81c1a","file":"Shlomob/ocmonitor-share:claude.md","line":159,"type":"file-path","value":"green/yellow/red","sourceText":"Progress bars show percentage usage with color coding (green/yellow/red)"}
 {"id":"ea7c6f7dabed","file":"Shlomob/ocmonitor-share:claude.md","line":162,"type":"file-path","value":"services/report_generator.py","sourceText":"services/report_generator.py"}
@@ -340,19 +396,17 @@
 {"id":"c131cbf49ee4","file":"warper-org/warper:copilot-instructions.md","line":128,"type":"file-path","value":"Vue/Svelte/Vanilla","sourceText":"Future bindings for Vue/Svelte/Vanilla"}
 {"id":"ab317903891b","file":"warper-org/warper:copilot-instructions.md","line":135,"type":"file-path","value":"Radial/canvas","sourceText":"Radial/canvas layouts"}
 {"id":"3cf6eab927a0","file":"warper-org/warper:copilot-instructions.md","line":138,"type":"file-path","value":"SSR/SEO","sourceText":"SSR/SEO Ready"}
-{"id":"f46f2a87dcbe","file":"warper-org/warper:copilot-instructions.md","line":149,"type":"shell-command","value":"warper/","sourceText":"warper/"}
-{"id":"1e158ba091bf","file":"warper-org/warper:copilot-instructions.md","line":150,"type":"shell-command","value":"├── core/","sourceText":"├── core/                  # Core WASM-backed virtualization logic"}
-{"id":"4d51ff121a48","file":"warper-org/warper:copilot-instructions.md","line":151,"type":"shell-command","value":"│   └── virtualization.ts","sourceText":"│   └── virtualization.ts  # Pure logic in TS or Rust/WASM bind"}
-{"id":"ac882cbd35f6","file":"warper-org/warper:copilot-instructions.md","line":152,"type":"shell-command","value":"├── react/","sourceText":"├── react/"}
-{"id":"f9eb39015b08","file":"warper-org/warper:copilot-instructions.md","line":153,"type":"shell-command","value":"│   ├── hooks/","sourceText":"│   ├── hooks/             # useVirtualizer.ts"}
-{"id":"d1a9426dac19","file":"warper-org/warper:copilot-instructions.md","line":154,"type":"shell-command","value":"│   ├── components/","sourceText":"│   ├── components/        # WarperComponent.tsx"}
-{"id":"526f17728cd0","file":"warper-org/warper:copilot-instructions.md","line":155,"type":"shell-command","value":"│   └── devtools/","sourceText":"│   └── devtools/          # Debug overlay"}
-{"id":"2661e6a0a7ff","file":"warper-org/warper:copilot-instructions.md","line":156,"type":"shell-command","value":"├── wasm/","sourceText":"├── wasm/"}
-{"id":"612a6502e468","file":"warper-org/warper:copilot-instructions.md","line":157,"type":"shell-command","value":"│   └── rust/","sourceText":"│   └── rust/              # Rust source for wasm-pack"}
-{"id":"616dac14de55","file":"warper-org/warper:copilot-instructions.md","line":158,"type":"shell-command","value":"├── examples/","sourceText":"├── examples/              # Demo: list, grid, 1M rows, masonry"}
-{"id":"5f01677a61d7","file":"warper-org/warper:copilot-instructions.md","line":159,"type":"shell-command","value":"├── types/","sourceText":"├── types/                 # Shared TS types"}
-{"id":"a70d2af94be0","file":"warper-org/warper:copilot-instructions.md","line":160,"type":"shell-command","value":"├── benchmarks/","sourceText":"├── benchmarks/            # Comparisons to react-window, virtualized"}
-{"id":"22b7b533f5cd","file":"warper-org/warper:copilot-instructions.md","line":161,"type":"shell-command","value":"└── index.ts","sourceText":"└── index.ts               # Entry point"}
+{"id":"375689342242","file":"warper-org/warper:copilot-instructions.md","line":150,"type":"directory","value":"core","sourceText":"├── core/                  # Core WASM-backed virtualization logic"}
+{"id":"aa0d6460010a","file":"warper-org/warper:copilot-instructions.md","line":151,"type":"file-path","value":"core/virtualization.ts","sourceText":"│   └── virtualization.ts  # Pure logic in TS or Rust/WASM bind"}
+{"id":"a3a5baf177b8","file":"warper-org/warper:copilot-instructions.md","line":152,"type":"directory","value":"react","sourceText":"├── react/"}
+{"id":"c22aa8f4905b","file":"warper-org/warper:copilot-instructions.md","line":153,"type":"directory","value":"react/hooks","sourceText":"│   ├── hooks/             # useVirtualizer.ts"}
+{"id":"f8b747c956c3","file":"warper-org/warper:copilot-instructions.md","line":154,"type":"directory","value":"react/components","sourceText":"│   ├── components/        # WarperComponent.tsx"}
+{"id":"02ed5dacf0f5","file":"warper-org/warper:copilot-instructions.md","line":155,"type":"directory","value":"react/devtools","sourceText":"│   └── devtools/          # Debug overlay"}
+{"id":"05a923648e81","file":"warper-org/warper:copilot-instructions.md","line":156,"type":"directory","value":"wasm","sourceText":"├── wasm/"}
+{"id":"b637982ced9e","file":"warper-org/warper:copilot-instructions.md","line":157,"type":"directory","value":"wasm/rust","sourceText":"│   └── rust/              # Rust source for wasm-pack"}
+{"id":"2ba72139042b","file":"warper-org/warper:copilot-instructions.md","line":158,"type":"directory","value":"examples","sourceText":"├── examples/              # Demo: list, grid, 1M rows, masonry"}
+{"id":"4e4b2ed22929","file":"warper-org/warper:copilot-instructions.md","line":159,"type":"directory","value":"types","sourceText":"├── types/                 # Shared TS types"}
+{"id":"7e212156ba6a","file":"warper-org/warper:copilot-instructions.md","line":160,"type":"directory","value":"benchmarks","sourceText":"├── benchmarks/            # Comparisons to react-window, virtualized"}
+{"id":"3a899c7dc799","file":"warper-org/warper:copilot-instructions.md","line":161,"type":"file-path","value":"index.ts","sourceText":"└── index.ts               # Entry point"}
 {"id":"55873c835714","file":"warper-org/warper:copilot-instructions.md","line":179,"type":"file-path","value":"README.md","sourceText":"📚 Include in README.md"}
-{"id":"f9ccbdd10f30","file":"warper-org/warper:copilot-instructions.md","line":183,"type":"package-manager","value":"npm","sourceText":"npm install warper"}
 {"id":"e3313c9fa4f2","file":"warper-org/warper:copilot-instructions.md","line":183,"type":"shell-command","value":"npm install warper","sourceText":"npm install warper"}

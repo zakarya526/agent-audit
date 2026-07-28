@@ -23,7 +23,7 @@ for (const repoEntry of manifest.repos.filter((r: { repo: string }) => repos.inc
   for (const f of repoEntry.files) {
     const source = readFileSync(join("test/corpus/files", f.local), "utf8");
     const fileId = `${repoEntry.repo}:${f.sourcePath}`;
-    for (const c of extractFromMarkdown(fileId, source)) {
+    for (const c of extractFromMarkdown(fileId, source, { repoName: repoEntry.repo.split("/")[1] })) {
       n++;
       blind.push(JSON.stringify({ id: c.id, file: c.file, line: c.line, type: c.type, value: c.value, sourceText: c.sourceText }));
       full.push(JSON.stringify(c));

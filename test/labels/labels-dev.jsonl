@@ -356,3 +356,101 @@
 {"id":"1ae731c3c5ce","label":"not-claim","note":"slash word pair"}
 {"id":"1a6f6c125798","label":"not-claim","note":"repo slug"}
 {"id":"e3bce04f201e","label":"claim","note":"explicit (in repo)"}
+{"id":"63dd968d1c97","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"850dddc583a3","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"36885c2961bf","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"19eabe765bdf","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"86932119d521","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"d40995aedeef","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"5f12a9d73542","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"92d22681d955","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"a85e5f3c34f6","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"07f98ed7c1f1","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"814e04fef7e8","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"2b3c2e278e07","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"b4d3fa417f31","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"af585f972cd3","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"86ca5d5413c1","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"de3a8301b7ad","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"c476c25120f3","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"c254ceb970eb","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"04a403ac6dc7","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"5b29a89736bb","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"520bea4a3881","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"77795953bca4","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"9dc7e84597f9","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"4743f55798a5","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"03584f4d07b7","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"f5666d416fe5","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"933c8a184e37","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"e7d5238bf4a3","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"f76f34004d4e","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"d9b5e5859846","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"0a04c9417689","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"ae5b5ca898d1","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"0ea3d83572ac","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"9da1749fdc29","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"fcd6cd3685bb","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"57c56115bf70","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"73d98dc01348","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"81db1108b1e4","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"11bf2068ee5d","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"6f1b8d9f1fe1","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"9ca1aaafdd93","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"0db3282f0f17","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"d5bdb02fdaed","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"5b523fbf41c5","label":"claim","note":"was a recorded missed claim; extractor now emits it"}
+{"id":"9591a90d2851","label":"not-claim","note":"PR-body annotation string, not a command"}
+{"id":"cc6d9b76692c","label":"not-claim","note":"based under ci/pack_nuget/","rubricGap":true}
+{"id":"513a76cd9f0b","label":"not-claim","note":"based path","rubricGap":true}
+{"id":"78b094d52d90","label":"not-claim","note":"based under ci/ (gold rows keep resolved values)","rubricGap":true}
+{"id":"e1bed7f4e770","label":"not-claim","note":"based path","rubricGap":true}
+{"id":"7212cdca37a7","label":"not-claim","note":"based path","rubricGap":true}
+{"id":"0680c42ad0cd","label":"not-claim","note":"based path","rubricGap":true}
+{"id":"c5797e9754c6","label":"not-claim","note":"based under ci/","rubricGap":true}
+{"id":"ba9b8df47644","label":"not-claim","note":"based under ci/","rubricGap":true}
+{"id":"86fb25623f1d","label":"not-claim","note":"cargo profile output dir example (C2)"}
+{"id":"af047d29646b","label":"not-claim","note":"'mkdir' command word caught by dir-context rule"}
+{"id":"32fe83d1f484","label":"not-claim","note":"based under ci/pack_nuget/","rubricGap":true}
+{"id":"b2f06a62d8eb","label":"not-claim","note":"generic echo template with VAR=value placeholder"}
+{"id":"f5821493665a","label":"not-claim","note":"file extension token .nupkg, not a directory"}
+{"id":"72821a20a494","label":"not-claim","note":"based: imageflow_core/build.rs is the real path","rubricGap":true}
+{"id":"14c8b10c8cfb","label":"not-claim","note":"hedged 'if present' — not assertive (C1)"}
+{"id":"1e3a2e552e65","label":"not-claim","note":"template line with COMMAND placeholder; concrete examples are separate claims"}
+{"id":"3961dd353610","label":"not-claim","note":"product-generated file described, not repo state"}
+{"id":"c6a99ad4baf1","label":"not-claim","note":"collective before/ under scenario dirs, no concrete path (C3)"}
+{"id":"33c43e9abb33","label":"not-claim","note":"temp/ created during tests (C2)"}
+{"id":"2aab62c1b097","label":"claim","note":"JVM 21 requirement, falsifiable via gradle toolchain"}
+{"id":"bdb83279fe01","label":"not-claim","note":"SKILL.md to-create (C2)"}
+{"id":"eb46ac732868","label":"not-claim","note":"git clone with account placeholder (E9/E12)"}
+{"id":"f759532e4724","label":"not-claim","note":"Vite build output, gitignored (C2)"}
+{"id":"e2d5a0aa5a0e","label":"claim","note":"extensions/ directory asserted to exist"}
+{"id":"f9f4e11211f1","label":"not-claim","note":"based under ocmonitor/ocmonitor/","rubricGap":true}
+{"id":"6954bc328b24","label":"not-claim","note":"based","rubricGap":true}
+{"id":"7825c4fede03","label":"not-claim","note":"based","rubricGap":true}
+{"id":"368f202fca23","label":"not-claim","note":"based","rubricGap":true}
+{"id":"5748fda18bf1","label":"not-claim","note":"based","rubricGap":true}
+{"id":"51e85ccf6ac3","label":"not-claim","note":"generated by mock-data script (C2)"}
+{"id":"07d3b0593912","label":"not-claim","note":"doc bases it at ocmonitor/config.toml (L129)","rubricGap":true}
+{"id":"894164e412ae","label":"not-claim","note":"based","rubricGap":true}
+{"id":"7ef893651c6b","label":"not-claim","note":"based","rubricGap":true}
+{"id":"a2f98b2b6a63","label":"claim","note":"repo CLI command, concrete subcommand"}
+{"id":"86c9209cb035","label":"claim"}
+{"id":"794c6e4deb7b","label":"claim"}
+{"id":"da9f2d2c6cfd","label":"not-claim","note":"daily/weekly/monthly shorthand not runnable (C3)"}
+{"id":"1fa11571b19f","label":"claim"}
+{"id":"4e15ad590de5","label":"claim"}
+{"id":"b290c36debb5","label":"claim"}
+{"id":"184f515955b3","label":"claim"}
+{"id":"375689342242","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"aa0d6460010a","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"a3a5baf177b8","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"c22aa8f4905b","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"f8b747c956c3","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"02ed5dacf0f5","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"05a923648e81","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"b637982ced9e","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"2ba72139042b","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"4e4b2ed22929","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"7e212156ba6a","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"3a899c7dc799","label":"not-claim","note":"aspirational tree (C2)"}

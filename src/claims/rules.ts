@@ -76,10 +76,43 @@ export function isPlaceholder(token: string): boolean {
     /(?:^|\/)(?:path|dir)\/to(?:\/|$)/i.test(token) ||
     /\byour[-_]/i.test(token) ||
     /\bfoo\b|\bbar\b|\bbaz\b/i.test(token) ||
+    /^file\.\w+$/i.test(token) ||
     token.includes("$") ||
     token.includes("...")
   );
 }
+
+/**
+ * Looser placeholder rule for COMMAND values (DEV tuning): globs (`*.go`) and
+ * `<bump>`-style arg placeholders are legal in real, runnable instructions —
+ * only kill clearly-templated commands.
+ */
+export function isCommandPlaceholder(line: string): boolean {
+  return /\{[a-z_]+\}|\bX\.Y\.Z\b|(?:^|\s)(?:path|dir)\/to\//i.test(line);
+}
+
+/**
+ * Branch-name prefixes (DEV tuning: alibaba/hooks git.mdc): a two-segment,
+ * extension-less, slash-less token starting with one of these is a git branch
+ * pattern, not a path.
+ */
+export const BRANCH_PREFIXES = new Set([
+  "feat", "fix", "docs", "refactor", "style", "perf", "chore", "deps",
+  "feature", "bugfix", "hotfix", "release", "ci", "build", "test",
+]);
+
+/**
+ * Path segments that mark build/CI output, not repo state (rubric C2; DEV
+ * tuning: imageflow ci.mdc `artifacts/…`, `target/…`, Lurnby `app/static/dist`).
+ */
+export const OUTPUT_SEGMENTS = new Set([
+  "target", "artifacts", "dist", "out", "node_modules", "coverage", "tmp",
+  "temp", "venv", ".venv", "__pycache__", ".cache", ".next", "build-output",
+]);
+
+/** File extensions that make a bare basename path-shaped (DEV tuning). */
+export const BASENAME_EXT_RE =
+  /\.(?:ts|tsx|js|jsx|mjs|cjs|json|jsonc|yaml|yml|toml|md|mdx|py|go|rs|rb|php|java|kt|kts|swift|cs|fs|fsproj|csproj|sln|css|scss|sh|bash|zsh|ps1|cmd|bat|sql|graphql|proto|h|hpp|c|cpp|txt|cfg|ini|lock|xml|gradle|env)$/i;
 
 /** Prose tokens with a slash that are not paths ("and/or", "TCP/IP", "I/O"). */
 export const SLASH_WORD_DENYLIST = new Set([
@@ -94,7 +127,7 @@ export function isUrlish(token: string): boolean {
 
 /** Runtime-version claim pattern (rubric §2.4). */
 export const RUNTIME_RE =
-  /\b(node(?:\.js)?|python|ruby|rust|java|php|deno|bun|go(?:lang)?)\s*(?:version\s*)?(>=|<=|>|<|~|\^)?\s*v?(\d+(?:\.\d+){0,2})\s*(\+|(?:\s*or\s+(?:later|higher|newer|above))|(?:\s*and\s+(?:later|higher|newer|above)))?/i;
+  /\b(node(?:\.js)?|python|ruby|rust|java|jvm|php|deno|bun|go(?:lang)?)\s*(?:version\s*)?(>=|<=|>|<|~|\^)?\s*v?(\d+(?:\.\d+){0,2})\s*(\+|(?:\s*or\s+(?:later|higher|newer|above))|(?:\s*and\s+(?:later|higher|newer|above)))?/i;
 
 /** Explicit package-manager assertion in prose (rubric §2.3). */
 export const PM_PROSE_RE =
