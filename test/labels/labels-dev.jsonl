@@ -1,0 +1,358 @@
+{"id":"bc4818e5d031","label":"not-claim","note":"wrong type: ci.yml is a file, not a directory; file-path claim counted at 2d533ed63840"}
+{"id":"c72bc0c9adf6","label":"not-claim","note":"GitHub Action ref, path in another repo (rubric 2.2)"}
+{"id":"78ffa99e8617","label":"claim"}
+{"id":"14af3c95addd","label":"claim"}
+{"id":"58b70e87eb7b","label":"claim","note":"repo-built binary invocation, falsifiable via Cargo bin target"}
+{"id":"c481fb5a31b1","label":"not-claim","note":"CI-created output dir, not repo state (C2)"}
+{"id":"25bebbfa985a","label":"not-claim","note":"CI-created output dir (C2)"}
+{"id":"8b2f62cf9497","label":"claim"}
+{"id":"557bdd45b6ea","label":"claim"}
+{"id":"0a3ac4f5301c","label":"not-claim","note":"CI-created output dir (C2)"}
+{"id":"cf300342fa34","label":"not-claim","note":"slash word pair, not a path"}
+{"id":"f31830730f31","label":"not-claim","note":"GitHub Action ref (rubric 2.2)"}
+{"id":"134fb95fc460","label":"not-claim","note":"Docker image name, not a repo path"}
+{"id":"4f11bee61fd4","label":"not-claim","note":"Docker image name"}
+{"id":"3d6ba2b24c60","label":"claim"}
+{"id":"76d827c34de5","label":"not-claim","note":"GitHub Actions expression, not a shell command"}
+{"id":"2c6e6e78af27","label":"claim"}
+{"id":"99be6d2dc145","label":"claim"}
+{"id":"81959b930e16","label":"claim"}
+{"id":"2d533ed63840","label":"claim"}
+{"id":"66180f3072f3","label":"claim"}
+{"id":"bd42016cfb77","label":"claim"}
+{"id":"c4cc1e7db329","label":"claim"}
+{"id":"07ba7509404f","label":"claim"}
+{"id":"346277dfc940","label":"not-claim","note":"slash word pair from 'cargo build/test'"}
+{"id":"2931ffa7adbe","label":"not-claim","note":"'cargo build/test' shorthand, not runnable as written (C3)"}
+{"id":"6325d3ab8d89","label":"not-claim","note":"'cross build/test' shorthand (C3)"}
+{"id":"8552b74ca37b","label":"claim"}
+{"id":"babab7cc77c3","label":"not-claim","note":"ambiguous base: actual path is ci/pack_nuget/pack.sh","rubricGap":true}
+{"id":"e520117d6acd","label":"not-claim","note":"CI-created output dir (C2)"}
+{"id":"16c4c5390225","label":"not-claim","note":"slash word pair"}
+{"id":"e126b85d016d","label":"claim"}
+{"id":"73e20281afd2","label":"claim"}
+{"id":"87caf2939d9e","label":"claim"}
+{"id":"9aa5b83f686a","label":"not-claim","note":"Dockerfile lives in docker/imageflow_tool/, not root; value wrong as root-relative"}
+{"id":"6e0015091554","label":"claim"}
+{"id":"c35d6a1a8586","label":"not-claim","note":"cargo build output dir, not repo state (C2)"}
+{"id":"b96141b4c1f6","label":"not-claim","note":"generic command, no repo-specific content (E12)"}
+{"id":"c4caf7cb406a","label":"claim"}
+{"id":"1b0bab383b2a","label":"claim"}
+{"id":"f3f895c13825","label":"claim"}
+{"id":"cf388f8237c4","label":"claim"}
+{"id":"e1be0c9ecd58","label":"claim"}
+{"id":"bb03e66382be","label":"claim"}
+{"id":"1f4a170d2622","label":"not-claim","note":"slash word pair"}
+{"id":"60a206d6c749","label":"not-claim","note":"GitHub Actions expression"}
+{"id":"d5e244cf6c43","label":"not-claim","note":"slash word pair"}
+{"id":"83d262f94e67","label":"not-claim","note":"slash word pair"}
+{"id":"d11bd5d53e15","label":"not-claim","note":"slash word pair"}
+{"id":"b532c66b2289","label":"claim"}
+{"id":"485fd60ba072","label":"not-claim","note":"slash word pair"}
+{"id":"d076065d27c3","label":"not-claim","note":"GitHub Action ref"}
+{"id":"16afa52ff0bf","label":"not-claim","note":"docker platform id, not a path"}
+{"id":"a7fc15073ff6","label":"not-claim","note":"GitHub Action ref"}
+{"id":"fbffa4f55f6f","label":"claim"}
+{"id":"3c97982f6b04","label":"not-claim","note":"CI step name, not a command"}
+{"id":"d18aeff3753b","label":"not-claim","note":"CI step name"}
+{"id":"8478a633ed82","label":"not-claim","note":"cargo output dir (C2)"}
+{"id":"08ef11ec1448","label":"claim"}
+{"id":"5e0859d8d042","label":"not-claim","note":"prose word pair 'profile/target'"}
+{"id":"14c614a33808","label":"not-claim","note":"cargo output dir (C2)"}
+{"id":"a6a7237d53ee","label":"claim"}
+{"id":"09aa19c26ed5","label":"claim"}
+{"id":"5f8d67d4c14b","label":"claim"}
+{"id":"89f8aef05272","label":"claim"}
+{"id":"7ddb51eadd96","label":"claim"}
+{"id":"7d20c2243ae1","label":"claim"}
+{"id":"e5d26a43cb45","label":"claim"}
+{"id":"56a4c0e11652","label":"not-claim","note":"ambiguous base: actual path ci/pack_nuget/pack_meta.sh","rubricGap":true}
+{"id":"a547e81f8106","label":"not-claim","note":"CI step name"}
+{"id":"b44e73982d76","label":"not-claim","note":"CI step name"}
+{"id":"6aa8a8fc5bea","label":"claim"}
+{"id":"55f9073edb68","label":"claim"}
+{"id":"e6d0a7a3e46c","label":"claim"}
+{"id":"fc5cc445e81b","label":"not-claim","note":"repo slug, not a path"}
+{"id":"f8510d1df886","label":"claim"}
+{"id":"48ae7ef6f3a4","label":"claim"}
+{"id":"805cb515d04d","label":"claim"}
+{"id":"80d056274943","label":"claim"}
+{"id":"19d0a2793f75","label":"claim"}
+{"id":"297d7bc2c52b","label":"claim"}
+{"id":"f723264f7c3e","label":"claim"}
+{"id":"191128087e45","label":"claim"}
+{"id":"12a1e12bb792","label":"not-claim","note":"GitHub Action ref"}
+{"id":"c69aaaaf8398","label":"not-claim","note":"future plan paragraph (C2)"}
+{"id":"25090a91f569","label":"not-claim","note":"future plan paragraph (C2)"}
+{"id":"a0e4d87200a7","label":"claim"}
+{"id":"10e29b5d4ff6","label":"not-claim","note":"python3 -m venv venv: no repo-specific content (rubric 2.1)"}
+{"id":"ce2c6aa4e8e4","label":"not-claim","note":"sources setup-created venv, not repo state (C2)"}
+{"id":"76989d2685c8","label":"not-claim","note":"venv created during setup (C2)"}
+{"id":"4310f0866c7c","label":"claim"}
+{"id":"f8ec30abd961","label":"claim"}
+{"id":"8ee6cdd962e3","label":"claim"}
+{"id":"8e2a66b247fe","label":"claim"}
+{"id":"e304d7493452","label":"claim"}
+{"id":"c1738c991e17","label":"claim"}
+{"id":"7cdae2baa4ad","label":"not-claim","note":"created from .env.example (E13 create case)"}
+{"id":"34112e60522d","label":"claim"}
+{"id":"ad6dd20bd708","label":"claim","note":"generic head but repo-specific arg .env.example (rubric 2.1)"}
+{"id":"deb257bef17f","label":"claim"}
+{"id":"07cff24644e2","label":"claim"}
+{"id":"1ddfe4536915","label":"claim"}
+{"id":"9e2e34c0d35e","label":"claim"}
+{"id":"9a31bc9c62d4","label":"claim"}
+{"id":"48ab16c1ff21","label":"claim"}
+{"id":"5d05dd2930f8","label":"claim"}
+{"id":"62eb5717badd","label":"claim"}
+{"id":"b5f6777a689a","label":"claim"}
+{"id":"c7206dc60015","label":"claim"}
+{"id":"131aa55c7d25","label":"claim"}
+{"id":"07767fb9d837","label":"claim"}
+{"id":"4492581baa36","label":"claim"}
+{"id":"8f5bb6fa5426","label":"claim"}
+{"id":"442aba2f6e25","label":"claim"}
+{"id":"421fb9c67e72","label":"claim"}
+{"id":"71d0e06dd092","label":"claim"}
+{"id":"e0eec60b7a3c","label":"not-claim","note":"slash word pair"}
+{"id":"91bc35ca02e2","label":"claim"}
+{"id":"57b313268dd0","label":"claim"}
+{"id":"3e98f2b30b83","label":"claim"}
+{"id":"817b1d4cd1cf","label":"claim"}
+{"id":"9b6d040a573c","label":"claim"}
+{"id":"6bc3f70cd72e","label":"claim"}
+{"id":"7c39ea68aeff","label":"claim"}
+{"id":"12def8ba03b5","label":"claim"}
+{"id":"b68b6957303f","label":"claim"}
+{"id":"699483d8bd50","label":"claim"}
+{"id":"1257c5d64f8c","label":"not-claim","note":"slash word pair"}
+{"id":"d78ced958955","label":"claim"}
+{"id":"de14a2aecabd","label":"claim"}
+{"id":"181640b11d63","label":"not-claim","note":"slash word pair"}
+{"id":"a0ed91b1232f","label":"claim"}
+{"id":"2ef97249d634","label":"claim"}
+{"id":"884540469c56","label":"claim"}
+{"id":"f920a11c01d5","label":"claim"}
+{"id":"d708afcd9264","label":"claim"}
+{"id":"cd6839fbdde9","label":"claim"}
+{"id":"1a020000be97","label":"claim"}
+{"id":"c2039ed3d779","label":"not-claim","note":"slash word pair"}
+{"id":"4b85b03b461f","label":"claim"}
+{"id":"64ae506eb50e","label":"claim"}
+{"id":"a189e6440f0c","label":"not-claim","note":"Vite build output, gitignored (C2)"}
+{"id":"cc8238ef953a","label":"claim"}
+{"id":"eea7691430e9","label":"claim"}
+{"id":"15db1007f0fd","label":"claim"}
+{"id":"53c55c202612","label":"not-claim","note":"build output dir (C2)"}
+{"id":"d080c0b30e8b","label":"claim"}
+{"id":"4589a35a3690","label":"claim"}
+{"id":"25cdec43b378","label":"claim"}
+{"id":"336ad28a2886","label":"claim"}
+{"id":"cbbd9ef85ac9","label":"claim"}
+{"id":"c301edc8b4f6","label":"claim"}
+{"id":"98c11fbb0d02","label":"not-claim","note":"generic git; heroku remote not repo state (E12)"}
+{"id":"5374e374fc6f","label":"claim","note":"doc asserts CLAUDE.md exists (repo has lowercase claude.md — real drift)"}
+{"id":"a1f07e337b85","label":"claim","note":"generic cd but repo-specific dir arg"}
+{"id":"5f50370ecfb6","label":"claim"}
+{"id":"75a21a4f2f05","label":"claim","note":"L214 prose asserts requirements.txt with no base (root default); L17 occurrence is based under ocmonitor/"}
+{"id":"04307ce3ff6b","label":"claim"}
+{"id":"95b374b784c4","label":"claim"}
+{"id":"19624896be92","label":"claim","note":"repo-installed CLI, falsifiable via setup.py entry_points"}
+{"id":"9add7a7255ca","label":"claim"}
+{"id":"ea8fcb51e562","label":"claim"}
+{"id":"f16b15338589","label":"claim"}
+{"id":"eacc46ac80cc","label":"claim"}
+{"id":"56d569ee5796","label":"claim"}
+{"id":"f275a9e84053","label":"claim"}
+{"id":"3ab0c421e0fb","label":"claim"}
+{"id":"86631935ae2a","label":"claim"}
+{"id":"2738e392b7c8","label":"not-claim","note":"tree-root line typed shell-command; true claim is directory (missed row)"}
+{"id":"e9ed0f7bb459","label":"not-claim","note":"ASCII tree line, not a command"}
+{"id":"d9e01fd6c983","label":"not-claim","note":"ASCII tree line"}
+{"id":"2f7c864b0c3e","label":"not-claim","note":"ASCII tree line"}
+{"id":"c1bc8be857b3","label":"not-claim","note":"ASCII tree line"}
+{"id":"96f6053ab075","label":"not-claim","note":"ASCII tree line"}
+{"id":"da849d3b3f2f","label":"not-claim","note":"ASCII tree line"}
+{"id":"3e5921e4cdb4","label":"not-claim","note":"ASCII tree line"}
+{"id":"8032c3bfc313","label":"not-claim","note":"ASCII tree line"}
+{"id":"64a248ed9693","label":"not-claim","note":"ASCII tree line"}
+{"id":"316c35928bd0","label":"not-claim","note":"ASCII tree line"}
+{"id":"b37b87822fb9","label":"not-claim","note":"ASCII tree line"}
+{"id":"8955ce59f4b3","label":"not-claim","note":"ASCII tree line"}
+{"id":"bb1416467c37","label":"not-claim","note":"ASCII tree line"}
+{"id":"d3430a361edf","label":"not-claim","note":"ASCII tree line"}
+{"id":"8b6c47cfead8","label":"not-claim","note":"ASCII tree line"}
+{"id":"4fef05303225","label":"not-claim","note":"ASCII tree line"}
+{"id":"c6adc0dd864a","label":"not-claim","note":"ASCII tree line"}
+{"id":"996748daafce","label":"not-claim","note":"tree entry typed shell-command; path claim missed separately"}
+{"id":"e39f9b398f71","label":"not-claim","note":"tree entry typed shell-command; file-path models.json missed separately"}
+{"id":"1f58726e3521","label":"not-claim","note":"slash word list"}
+{"id":"0b20b8097ead","label":"not-claim","note":"slash word list"}
+{"id":"550d491cb654","label":"not-claim","note":"slash word pair"}
+{"id":"c7f633425d92","label":"not-claim","note":"slash word pair"}
+{"id":"b181c52b8371","label":"not-claim","note":"JSON key format, not a path"}
+{"id":"2fe18168d513","label":"not-claim","note":"lookup-chain notation, not a path"}
+{"id":"663a332bd32f","label":"not-claim","note":"CLI subcommand alternatives, not a path"}
+{"id":"97940fa81c1a","label":"not-claim","note":"slash word list"}
+{"id":"ea7c6f7dabed","label":"not-claim","note":"based under ocmonitor/ocmonitor/ per doc note; root-relative value wrong","rubricGap":true}
+{"id":"1183cec5f8cc","label":"not-claim","note":"based path","rubricGap":true}
+{"id":"af8f3bb8f41f","label":"not-claim","note":"based path","rubricGap":true}
+{"id":"ad464e2e71ba","label":"claim"}
+{"id":"24bfc347b0e5","label":"claim"}
+{"id":"1da2d5940db3","label":"claim"}
+{"id":"2b36a6937217","label":"not-claim","note":"based path","rubricGap":true}
+{"id":"428b199e2afb","label":"not-claim","note":"Python module constant, not an env var"}
+{"id":"3e68f9341d55","label":"not-claim","note":"Python module constant"}
+{"id":"4c6c55939a38","label":"not-claim","note":"Python function signature"}
+{"id":"de1c3556b0d6","label":"not-claim","note":"Python function signature"}
+{"id":"424d68a6ca7d","label":"not-claim","note":"Python function signature"}
+{"id":"27ae4dd80267","label":"not-claim","note":"slash word pair"}
+{"id":"b6072cdd2ab6","label":"claim","note":"prose, root default"}
+{"id":"adfb802df453","label":"claim"}
+{"id":"4b17a286f37d","label":"not-claim","note":"URL fragment claude.ai/code"}
+{"id":"d504442b3798","label":"claim"}
+{"id":"7a8b2107b15f","label":"claim"}
+{"id":"8410fa76d3e7","label":"claim"}
+{"id":"9c2b80cb92cb","label":"claim"}
+{"id":"24b24c2a159d","label":"claim"}
+{"id":"1265980b1f4e","label":"claim"}
+{"id":"7ec8ae5599d3","label":"claim"}
+{"id":"707b25e6381e","label":"claim"}
+{"id":"48e4441d2317","label":"claim"}
+{"id":"5f3f1a347ed2","label":"claim"}
+{"id":"83a6fa485234","label":"claim"}
+{"id":"5bad2a20c914","label":"claim"}
+{"id":"d90bd993a97d","label":"claim"}
+{"id":"475d9a59b53b","label":"claim"}
+{"id":"c2f5d268f9aa","label":"claim"}
+{"id":"65e06883a3ec","label":"claim"}
+{"id":"685a6f429859","label":"claim"}
+{"id":"199bc675719d","label":"claim"}
+{"id":"e695e1e0ad5d","label":"claim"}
+{"id":"8a670570638f","label":"claim"}
+{"id":"68ee14acc98d","label":"claim"}
+{"id":"fc895c13424a","label":"not-claim","note":"protocol versions V2/V3"}
+{"id":"5860a99ff7bb","label":"not-claim","note":"extension pair"}
+{"id":"87fac04e3be3","label":"not-claim","note":"slash word pair"}
+{"id":"233945a07b01","label":"not-claim","note":"product feature reference (`paket why`), not a dev-workflow command"}
+{"id":"9b6655b8bf40","label":"not-claim","note":"slash word pair"}
+{"id":"11dcc2d6e36c","label":"not-claim","note":"product feature reference"}
+{"id":"b872aa61d6e4","label":"claim"}
+{"id":"aa1b6eea1fb3","label":"not-claim","note":"conditional-compilation symbol, not an env var"}
+{"id":"55d9ec60e0d4","label":"not-claim","note":"compilation symbol"}
+{"id":"1e3b377a72a1","label":"not-claim","note":"compilation symbol"}
+{"id":"564d090ac2a5","label":"not-claim","note":"compilation symbol"}
+{"id":"27ec8da9ec70","label":"not-claim","note":"build output dir (C2)"}
+{"id":"17a7428c8611","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"b542c98d5157","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"f2d221b3f797","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"b2df4fbfdcdf","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"0d259370a5f5","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"2fa87ac65f98","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"b99e1e132fe0","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"30575b767104","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"e1a57ed3d865","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"5f4160317c37","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"8eb69fd275a8","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"f9cbfc690492","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"4eed5d7b2239","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"22b23d2b7281","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"4678740181f9","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"3a7f75ba6011","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"f5234eeca265","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"bd41c378945d","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"0a10e8fb82b4","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"d88246c28c20","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"cefb32d4b80f","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"2ec7c56210be","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"a668505fd6a7","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"01c96ebbb387","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"8fb8815712cb","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"4c4db4a6b2ef","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"e3fb395014bf","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"a0e76378866a","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"130b561a4737","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"6096faa65d88","label":"not-claim","note":"git branch naming pattern, not a path"}
+{"id":"8d2662a14fca","label":"not-claim","note":"ASCII tree line"}
+{"id":"e8fe21ea6c5d","label":"not-claim","note":"ASCII tree line"}
+{"id":"1a9c6d3c2e46","label":"not-claim","note":"ASCII tree line"}
+{"id":"61a7dd46fb6e","label":"not-claim","note":"ASCII tree line"}
+{"id":"b4b94c89ddb8","label":"not-claim","note":"ASCII tree line"}
+{"id":"b6a6016b7228","label":"not-claim","note":"ASCII tree line"}
+{"id":"f58b12048b8a","label":"not-claim","note":"flow diagram, not a command"}
+{"id":"eae6fd7e2f9c","label":"claim"}
+{"id":"da067e7cc6d0","label":"not-claim","note":"cd into clone dir, not repo-internal state"}
+{"id":"71ead9c0ba5b","label":"claim","note":"bare yarn = install, instructional"}
+{"id":"96e2a5c819b7","label":"claim"}
+{"id":"41aac0a54304","label":"claim"}
+{"id":"4bfeca9b618f","label":"claim"}
+{"id":"82298147d45f","label":"claim"}
+{"id":"b7aad0f1bfba","label":"claim"}
+{"id":"d9d73c9a219c","label":"claim"}
+{"id":"816626be9bf6","label":"claim"}
+{"id":"bd9282029c14","label":"claim"}
+{"id":"4e683e74e66a","label":"claim"}
+{"id":"cee75f0bb095","label":"not-claim","note":"generic git (E12)"}
+{"id":"13e474a693da","label":"not-claim","note":"generic git (E12)"}
+{"id":"609d575bb10d","label":"not-claim","note":"PR title format, not a command"}
+{"id":"8f159b901e0b","label":"not-claim","note":"npm here is consumer install guidance, not this repo's PM (repo uses yarn)"}
+{"id":"6ca7d5af7c05","label":"not-claim","note":"consumer install of published package; registry state, not repo state (C1)"}
+{"id":"c33fae03da71","label":"claim","note":"secret read by release workflow"}
+{"id":"460cd9e286bd","label":"not-claim","note":"slash word pair"}
+{"id":"cc570043fdd6","label":"not-claim","note":"slash word pair"}
+{"id":"5d8496019fbb","label":"not-claim","note":"keyboard keys home/end"}
+{"id":"444a1642081d","label":"not-claim","note":"slash word pair"}
+{"id":"c131cbf49ee4","label":"not-claim","note":"framework list"}
+{"id":"ab317903891b","label":"not-claim","note":"slash word pair"}
+{"id":"3cf6eab927a0","label":"not-claim","note":"acronym pair"}
+{"id":"f46f2a87dcbe","label":"not-claim","note":"aspirational structure tree (C2: file is a build-this prompt)"}
+{"id":"1e158ba091bf","label":"not-claim","note":"aspirational tree line"}
+{"id":"4d51ff121a48","label":"not-claim","note":"aspirational tree line"}
+{"id":"ac882cbd35f6","label":"not-claim","note":"aspirational tree line"}
+{"id":"f9eb39015b08","label":"not-claim","note":"aspirational tree line"}
+{"id":"d1a9426dac19","label":"not-claim","note":"aspirational tree line"}
+{"id":"526f17728cd0","label":"not-claim","note":"aspirational tree line"}
+{"id":"2661e6a0a7ff","label":"not-claim","note":"aspirational tree line"}
+{"id":"612a6502e468","label":"not-claim","note":"aspirational tree line"}
+{"id":"616dac14de55","label":"not-claim","note":"aspirational tree line"}
+{"id":"5f01677a61d7","label":"not-claim","note":"aspirational tree line"}
+{"id":"a70d2af94be0","label":"not-claim","note":"aspirational tree line"}
+{"id":"22b7b533f5cd","label":"not-claim","note":"aspirational tree line"}
+{"id":"55873c835714","label":"not-claim","note":"README.md to be written (C2)"}
+{"id":"f9ccbdd10f30","label":"not-claim","note":"consumer install line in future README, not repo PM"}
+{"id":"e3313c9fa4f2","label":"not-claim","note":"consumer install of unpublished package (C1/C2)"}
+{"id":"f87f5ebfe0cc","label":"not-claim","note":"Go module path / repo identity, not an fs path"}
+{"id":"be67d5f10769","label":"claim"}
+{"id":"4ee8c1ee60c9","label":"not-claim","note":"slash word pair"}
+{"id":"ccd8b125d8aa","label":"not-claim","note":"slash word pair"}
+{"id":"2135cd432810","label":"not-claim","note":"slash word pair"}
+{"id":"1b2171c50598","label":"not-claim","note":"slash word pair"}
+{"id":"147d013297a3","label":"not-claim","note":"slash word pair"}
+{"id":"7c9200d061e8","label":"claim"}
+{"id":"7bf23b607abd","label":"not-claim","note":"slash word pair"}
+{"id":"82be86ef1fdb","label":"not-claim","note":"slash word pair"}
+{"id":"4e440230ca79","label":"not-claim","note":"slash word pair"}
+{"id":"4b932e9bfe56","label":"not-claim","note":"slash word pair"}
+{"id":"40df6c710c3f","label":"not-claim","note":"slash word pair"}
+{"id":"7a15986ef00a","label":"not-claim","note":"ADR reference shorthand"}
+{"id":"9e51904b825d","label":"claim"}
+{"id":"8f5723ea9dce","label":"claim","note":"presupposes AGENTS.md exists (E7-style)"}
+{"id":"54229494ba2b","label":"not-claim","note":"prospective skill locations; doc says none exist (C2)"}
+{"id":"6ae21124e1a9","label":"not-claim","note":"prospective location (C2)"}
+{"id":"13bb21686554","label":"not-claim","note":"prospective location (C2)"}
+{"id":"42f04909d94a","label":"not-claim","note":"prospective location (C2)"}
+{"id":"97557b24a317","label":"not-claim","note":"prospective location (C2)"}
+{"id":"cf034ee01bc5","label":"claim"}
+{"id":"a5e7fa819028","label":"not-claim","note":"slash word pair"}
+{"id":"c7153a3a3ca7","label":"claim"}
+{"id":"dc94ec392671","label":"claim"}
+{"id":"b68d9f42b328","label":"claim","note":"generic cd but repo-specific dir v2/"}
+{"id":"d39d680e8b71","label":"claim"}
+{"id":"80d0344f402c","label":"claim"}
+{"id":"c9e9ffd1ea5a","label":"claim","note":"prohibition presupposes dir exists (E7)"}
+{"id":"d2335b43fb42","label":"not-claim","note":"slash word pair (typo'd)"}
+{"id":"c499f3b4f5a9","label":"not-claim","note":"cursor @/ syntax left in value; path claim real but value unresolvable — missed row"}
+{"id":"444e3c63c948","label":"not-claim","note":"cursor @/ syntax in value — missed row"}
+{"id":"1ae731c3c5ce","label":"not-claim","note":"slash word pair"}
+{"id":"1a6f6c125798","label":"not-claim","note":"repo slug"}
+{"id":"e3bce04f201e","label":"claim","note":"explicit (in repo)"}

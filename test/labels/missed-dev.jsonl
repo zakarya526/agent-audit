@@ -1,0 +1,81 @@
+{"file":"imazen/imageflow:.cursor/rules/ci.mdc","line":75,"type":"env-var","value":"PROFILE","note":"single-word env var in Key Environment Variables table; extractor requires underscore"}
+{"file":"imazen/imageflow:.cursor/rules/ci.mdc","line":89,"type":"env-var","value":"EXTENSION","note":"single-word env var in table"}
+{"file":"imazen/imageflow:.cursor/rules/ci.mdc","line":45,"type":"directory","value":"ci/cloud","note":"'subdirectories like cloud/' — single-segment token with resolvable ci/ base"}
+{"file":"imazen/imageflow:.cursor/rules/ci.mdc","line":45,"type":"directory","value":"ci/nixtools","note":"same sentence"}
+{"file":"imazen/imageflow:.cursor/rules/ci.mdc","line":45,"type":"directory","value":"ci/wintools","note":"same sentence"}
+{"file":"imazen/imageflow:.cursor/rules/ci.mdc","line":45,"type":"directory","value":"ci/packaging_extras","note":"same sentence"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":88,"type":"file-path","value":"learnbetter.py","note":"inline code, no slash, not a known filename"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":89,"type":"file-path","value":"config.py","note":"inline code, no slash"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":91,"type":"file-path","value":"app/models/user.py","note":"listed in parens with base app/models/ in same sentence"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":91,"type":"file-path","value":"app/models/article.py","note":"same"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":91,"type":"file-path","value":"app/models/highlight.py","note":"same"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":91,"type":"file-path","value":"app/models/event.py","note":"same"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":91,"type":"file-path","value":"app/models/tag.py","note":"same"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":164,"type":"directory","value":"client","note":"'client/ - Preact source code'; single-segment trailing-slash token"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":203,"type":"file-path","value":"client/css/palette.css","note":"'palette.css defines colors', base resolvable from L202"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":203,"type":"file-path","value":"client/css/theme.css","note":"same sentence"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":218,"type":"env-var","value":"FLASK_DEBUG","note":"inline code FLASK_DEBUG=0, explicit set instruction"}
+{"file":"Roznoshchik/Lurnby:CLAUDE.md","line":234,"type":"directory","value":".claude","note":"'Explore the .claude folder'"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":55,"type":"directory","value":"ocmonitor/ocmonitor","note":"tree root + L9 note"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":56,"type":"file-path","value":"ocmonitor/ocmonitor/cli.py","note":"tree entry, resolved against tree root"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":57,"type":"file-path","value":"ocmonitor/ocmonitor/config.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":58,"type":"directory","value":"ocmonitor/ocmonitor/models","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":59,"type":"file-path","value":"ocmonitor/ocmonitor/models/session.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":60,"type":"file-path","value":"ocmonitor/ocmonitor/models/analytics.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":61,"type":"directory","value":"ocmonitor/ocmonitor/services","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":62,"type":"file-path","value":"ocmonitor/ocmonitor/services/session_analyzer.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":63,"type":"file-path","value":"ocmonitor/ocmonitor/services/report_generator.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":64,"type":"file-path","value":"ocmonitor/ocmonitor/services/export_service.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":65,"type":"file-path","value":"ocmonitor/ocmonitor/services/live_monitor.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":66,"type":"directory","value":"ocmonitor/ocmonitor/ui","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":67,"type":"file-path","value":"ocmonitor/ocmonitor/ui/table_builder.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":68,"type":"directory","value":"ocmonitor/ocmonitor/utils","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":69,"type":"file-path","value":"ocmonitor/ocmonitor/utils/file_utils.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":70,"type":"file-path","value":"ocmonitor/ocmonitor/utils/time_utils.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":71,"type":"file-path","value":"ocmonitor/ocmonitor/utils/formatting.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":72,"type":"file-path","value":"ocmonitor/ocmonitor/utils/error_handling.py","note":"tree entry"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":141,"type":"file-path","value":"models.json","note":"'Edit models.json' — root default; tree candidate was wrong type"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":16,"type":"directory","value":"ocmonitor","note":"cd ocmonitor arg, single segment"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":17,"type":"file-path","value":"ocmonitor/requirements.txt","note":"based by cd ocmonitor in same fence"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":35,"type":"directory","value":"ocmonitor/ocmonitor/tests","note":"pytest tests/ based per L29 comment"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":167,"type":"file-path","value":"ocmonitor/ocmonitor/tests/unit/test_time_utils.py","note":"based"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":30,"type":"file-path","value":"ocmonitor/ocmonitor/test_basic.py","note":"script arg, based"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":31,"type":"file-path","value":"ocmonitor/ocmonitor/test_simple.py","note":"based"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":32,"type":"file-path","value":"ocmonitor/ocmonitor/test_zero_token_filter.py","note":"based"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":41,"type":"file-path","value":"ocmonitor/ocmonitor/generate_mock_data.py","note":"based"}
+{"file":"Shlomob/ocmonitor-share:claude.md","line":21,"type":"file-path","value":"install.sh","note":"./install.sh — path claim of the command's script; single segment after ./ strip"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":56,"type":"file-path","value":"Paket.Core.fsproj","note":"basename reference; base src/Paket.Core/ inferable"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":58,"type":"directory","value":"src/Paket.Core/Common","note":"numbered list of layer dirs with trailing slash, base in heading context"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":59,"type":"directory","value":"src/Paket.Core/Versioning","note":"same"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":60,"type":"directory","value":"src/Paket.Core/Dependencies","note":"same"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":61,"type":"directory","value":"src/Paket.Core/PaketConfigFiles","note":"same"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":62,"type":"directory","value":"src/Paket.Core/Installation","note":"same"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":63,"type":"directory","value":"src/Paket.Core/PackageAnalysis","note":"same"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":64,"type":"directory","value":"src/Paket.Core/PackageManagement","note":"same"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":65,"type":"directory","value":"src/Paket.Core/Packaging","note":"same"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":79,"type":"file-path","value":"PublicAPI.fs","note":"basename; base src/Paket.Core/ inferable"}
+{"file":"fsprojects/Paket:CLAUDE.md","line":107,"type":"file-path","value":"RELEASE_NOTES.md","note":"'The build script reads RELEASE_NOTES.md', root default"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":7,"type":"directory","value":"packages","note":"tree entry"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":8,"type":"directory","value":"packages/docusaurus-plugin-openapi-docs","note":"tree entry"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":9,"type":"directory","value":"packages/docusaurus-theme-openapi-docs","note":"tree entry"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":10,"type":"directory","value":"demo","note":"tree entry + L3 prose"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":11,"type":"directory","value":"scripts","note":"tree entry"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":74,"type":"shell-command","value":"yarn release:version <bump>","note":"placeholder arg but concrete script name; extractor drops on placeholder"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":77,"type":"file-path","value":"lerna.json","note":"inline code, no slash, not in known-filenames"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":85,"type":"file-path","value":"CHANGELOG.md","note":"inline code, not in known-filenames"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":165,"type":"file-path","value":"release.yaml","note":"workflow basename, base .github/workflows inferable"}
+{"file":"PaloAltoNetworks/docusaurus-openapi-docs:AGENTS.md","line":181,"type":"file-path","value":"release-beta.yaml","note":"same"}
+{"file":"nextdns/nextdns:AGENTS.md","line":39,"type":"directory","value":"proxy","note":"Go package dir, inline code, no slash"}
+{"file":"nextdns/nextdns:AGENTS.md","line":39,"type":"directory","value":"resolver","note":"same"}
+{"file":"nextdns/nextdns:AGENTS.md","line":39,"type":"directory","value":"router","note":"same"}
+{"file":"nextdns/nextdns:AGENTS.md","line":39,"type":"directory","value":"config","note":"same"}
+{"file":"nextdns/nextdns:AGENTS.md","line":39,"type":"directory","value":"host","note":"same"}
+{"file":"nextdns/nextdns:AGENTS.md","line":39,"type":"directory","value":"ctl","note":"same"}
+{"file":"six2dez/burp-ai-agent:CLAUDE.md","line":12,"type":"runtime-version","value":"java>=21","note":"'Kotlin (JVM 21)' — JVM not in runtime regex"}
+{"file":"groupultra/telegram-search:.cursor/rules/db.mdc","line":16,"type":"directory","value":"drizzle","note":"single-segment trailing-slash token"}
+{"file":"DataDog/stratus-red-team:AGENTS.md","line":13,"type":"shell-command","value":"go run cmd/stratus/*.go list","note":"concrete example; glob killed by placeholder filter"}
+{"file":"DataDog/stratus-red-team:AGENTS.md","line":13,"type":"shell-command","value":"go run cmd/stratus/*.go detonate aws.persistence.admin-iam-user","note":"same"}
+{"file":"DataDog/stratus-red-team:AGENTS.md","line":13,"type":"directory","value":"v2/cmd/stratus","note":"based under v2/ per L12"}
+{"file":"imazen/imageflow:.cursor/rules/ffi.mdc","line":8,"type":"file-path","value":"imageflow_core/src/context_method.rs","note":"cursor @/ prefix needs normalization"}
+{"file":"imazen/imageflow:.cursor/rules/ffi.mdc","line":10,"type":"file-path","value":"imageflow_abi/src/lib.rs","note":"same"}
+{"file":"imazen/imageflow:.cursor/rules/ffi.mdc","line":10,"type":"file-path","value":"bindings/headers/imageflow_default.h","note":"mdc: link URL form"}
