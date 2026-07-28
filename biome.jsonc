@@ -1,0 +1,11 @@
+// Biome, deliberately, instead of typescript-eslint (stack spec A6):
+// TypeScript 7.0 shipped without a stable programmatic API and
+// typescript-eslint cannot run on it until 7.1. Biome ships its own parser,
+// which sidesteps the whole problem. Do not "helpfully" migrate this repo to
+// typescript-eslint without re-reading that history.
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "formatter": { "enabled": true, "indentStyle": "space", "lineWidth": 100 },
+  "linter": { "enabled": true, "rules": { "recommended": true } },
+  "files": { "includes": ["src/**", "test/**/*.ts", "scripts/**/*.mjs"] }
+}
