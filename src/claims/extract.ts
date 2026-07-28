@@ -570,6 +570,14 @@ function handleInlineCode(node: InlineCode, ctx: Ctx, before: string, after: str
 const PROSE_CMD_RE =
   /\b(?:run|running|execute)\s+((?:npm|pnpm|yarn|bun|npx|make|cargo|go|pip|pip3|poetry|uv|pytest|tox|gradle|mvn|rake|composer|deno)\s+[\w:./ -]{1,60})/i;
 
+/**
+ * Phase 1 bug-2 fix: CJK characters (and CJK/fullwidth punctuation) are token
+ * boundaries. Chinese instruction files embed paths directly against prose
+ * with no whitespace (`参考apps/background/statistics.js中的实现`). Ranges:
+ * CJK unified + extensions, kana, hangul, CJK symbols/punct, fullwidth forms.
+ */
+const TOKEN_BOUNDARY_RE = /[\s⺀-鿿぀-ヿ가-힯豈-﫿︰-﹏＀-￯　-〿]+/u;
+
 function handleProse(node: Text, ctx: Ctx): void {
   const line = node.position?.start.line ?? 0;
   const text = node.value;
@@ -590,7 +598,7 @@ function handleProse(node: Text, ctx: Ctx): void {
   const cmd = text.match(PROSE_CMD_RE);
   if (cmd?.[1]) push(ctx, "shell-command", cmd[1].trim(), line, text, "prose", "low");
 
-  for (const rawToken of text.split(/\s+/)) {
+  for (const rawToken of text.split(TOKEN_BOUNDARY_RE)) {
     const token = rawToken.replace(/^[("'`[]+|[)"'`\],.;:!?]+$/g, "");
     if (!token || token.length < 3) continue;
     if (SLASH_WORD_DENYLIST.has(token.toLowerCase())) continue;

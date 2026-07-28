@@ -57,3 +57,30 @@ describe("bug 1: slash-containing command heads", () => {
     expect(reported).toEqual([]);
   });
 });
+
+describe("bug 2: CJK-adjacent path tokens", () => {
+  it("splits paths out of CJK prose", () => {
+    const md =
+      "数据统计分析的维度，都要参考apps/background/statistics.js中的实现，以及在background.js中调用。";
+    const paths = extract(md)
+      .filter((c) => c.type === "file-path")
+      .map((c) => c.value);
+    expect(paths).toContain("apps/background/statistics.js");
+  });
+
+  it("treats fullwidth punctuation as a boundary", () => {
+    const md = "MongoDB的连接字符串在server/config.js中配置（参考README.md文件）。";
+    const paths = extract(md)
+      .filter((c) => c.type === "file-path")
+      .map((c) => c.value);
+    expect(paths).toContain("server/config.js");
+    expect(paths).toContain("README.md");
+  });
+
+  it("never emits values containing CJK characters", () => {
+    const md = "参考apps/background/statistics.js中的实现。目录是apps/下的独立目录。";
+    for (const c of extract(md)) {
+      expect(c.value).not.toMatch(/[⺀-鿿぀-ヿ가-힯＀-￯]/u);
+    }
+  });
+});

@@ -29,6 +29,9 @@
 {"id":"130b561a4737","file":"alibaba/hooks:.cursor/rules/git.mdc","line":47,"type":"file-path","value":"deps/upgrade-react-19","sourceText":"deps/upgrade-react-19","form":"inline-code","confidence":"low","reported":false}
 {"id":"6096faa65d88","file":"alibaba/hooks:.cursor/rules/git.mdc","line":48,"type":"file-path","value":"deps/update-dependencies","sourceText":"deps/update-dependencies","form":"inline-code","confidence":"low","reported":false}
 {"id":"9591a90d2851","file":"alibaba/hooks:.cursor/rules/git.mdc","line":89,"type":"shell-command","value":"> Submitted by Cursor","sourceText":"> Submitted by Cursor","form":"inline-code","confidence":"low","reported":false}
+{"id":"a70f5328d123","file":"alibaba/hooks:.cursor/rules/git.mdc","line":96,"type":"file-path","value":"feature/xxx","sourceText":"feature/xxx：新特性","form":"path-token","confidence":"low","reported":false}
+{"id":"135b3f0b5ce7","file":"alibaba/hooks:.cursor/rules/git.mdc","line":97,"type":"file-path","value":"fix/xxx","sourceText":"fix/xxx：Bug 修复","form":"path-token","confidence":"low","reported":false}
+{"id":"bff0d140627a","file":"alibaba/hooks:.cursor/rules/git.mdc","line":98,"type":"file-path","value":"docs/xxx","sourceText":"docs/xxx：文档更新","form":"path-token","confidence":"low","reported":false}
 {"id":"2d533ed63840","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":8,"type":"file-path","value":".github/workflows/ci.yml","sourceText":".github/workflows/ci.yml","form":"inline-code","confidence":"medium","reported":true}
 {"id":"73e20281afd2","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":8,"type":"directory","value":"ci","sourceText":"ci/","form":"inline-code","confidence":"medium","reported":true}
 {"id":"c72bc0c9adf6","file":"imazen/imageflow:.cursor/rules/ci.mdc","line":13,"type":"file-path","value":"houseabsolute/actions-rust-cross","sourceText":"houseabsolute/actions-rust-cross","form":"inline-code","confidence":"medium","reported":true}

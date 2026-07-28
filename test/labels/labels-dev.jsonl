@@ -454,3 +454,6 @@
 {"id":"4e4b2ed22929","label":"not-claim","note":"aspirational tree (C2)"}
 {"id":"7e212156ba6a","label":"not-claim","note":"aspirational tree (C2)"}
 {"id":"3a899c7dc799","label":"not-claim","note":"aspirational tree (C2)"}
+{"id":"a70f5328d123","label":"not-claim","note":"git branch naming pattern (CJK-boundary fix surfaced it; xxx is a placeholder)"}
+{"id":"135b3f0b5ce7","label":"not-claim","note":"git branch naming pattern"}
+{"id":"bff0d140627a","label":"not-claim","note":"git branch naming pattern"}
