@@ -9,22 +9,72 @@ import { discoverInstructionFiles } from "./discover.js";
 import { extractFromMarkdown } from "./extract.js";
 import type { Candidate, CheckedClaim, ClaimVerdict, RunResult } from "./types.js";
 
-export function auditRepo(repoDir: string): RunResult {
+/** A suppression rule from config: all present fields must match the claim. */
+export interface Suppression {
+  file?: string;
+  type?: Candidate["type"];
+  value: string;
+}
+
+export interface AuditOptions {
+  suppress?: Suppression[];
+  repoName?: string;
+}
+
+/** Inline suppression: an HTML comment silences claims on its own and the next line. */
+const INLINE_IGNORE_RE = /<!--\s*agent-audit-ignore\b/;
+
+function suppressedLines(source: string): Set<number> {
+  const lines = new Set<number>();
+  source.split("\n").forEach((l, i) => {
+    if (INLINE_IGNORE_RE.test(l)) {
+      lines.add(i + 1);
+      lines.add(i + 2);
+    }
+  });
+  return lines;
+}
+
+function matchesSuppression(claim: CheckedClaim, rules: Suppression[]): boolean {
+  return rules.some(
+    (r) =>
+      r.value === claim.value &&
+      (r.type === undefined || r.type === claim.type) &&
+      (r.file === undefined || r.file === claim.file),
+  );
+}
+
+export function auditRepo(repoDir: string, opts: AuditOptions = {}): RunResult {
   const files = discoverInstructionFiles(repoDir);
   if (files.length === 0) {
     // A4: zero instruction files is NOT a clean pass.
-    return { status: "no_instructions", files: [], claims: [] };
+    return { status: "no_instructions", files: [], claims: [], suppressed: 0 };
   }
   const claims: CheckedClaim[] = [];
+  let suppressed = 0;
   for (const file of files) {
     const source = readFileSync(join(repoDir, file), "utf8");
-    for (const cand of extractFromMarkdown(file, source)) {
+    const ignoreLines = suppressedLines(source);
+    for (const cand of extractFromMarkdown(file, source, { repoName: opts.repoName })) {
       if (!cand.reported) continue;
-      claims.push(checkClaim(repoDir, cand));
+      if (ignoreLines.has(cand.line)) {
+        suppressed++;
+        continue;
+      }
+      const checked = checkClaim(repoDir, cand);
+      if (opts.suppress && matchesSuppression(checked, opts.suppress)) {
+        suppressed++;
+        continue;
+      }
+      claims.push(checked);
     }
   }
-  const status = claims.some((c) => c.verdict === "failed") ? "drift" : "ok";
-  return { status, files, claims };
+  // Status keys on the HIGH tier only: tier-2 (medium) claims are
+  // informational and never flip the verdict or the exit code.
+  const status = claims.some((c) => c.verdict === "failed" && c.confidence === "high")
+    ? "drift"
+    : "ok";
+  return { status, files, claims, suppressed };
 }
 
 export function checkClaim(repoDir: string, cand: Candidate): CheckedClaim {

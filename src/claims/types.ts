@@ -58,4 +58,6 @@ export interface RunResult {
   status: RunStatus;
   files: string[];
   claims: CheckedClaim[];
+  /** Claims silenced by inline agent-audit-ignore comments or config rules. */
+  suppressed: number;
 }
